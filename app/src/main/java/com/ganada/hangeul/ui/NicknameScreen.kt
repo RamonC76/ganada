@@ -16,7 +16,6 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
@@ -26,13 +25,11 @@ import com.ganada.hangeul.hangul.Hangul
 import com.ganada.hangeul.ui.theme.Bad
 import com.ganada.hangeul.ui.theme.Blue
 import com.ganada.hangeul.ui.theme.Muted
-import kotlinx.coroutines.launch
 
 /** 별명: el apodo del ranking también se escribe con el teclado coreano. */
 @Composable
 fun NicknameScreen(onDone: () -> Unit) {
     val s = LocalServices.current
-    val scope = rememberCoroutineScope()
     val input = rememberKoreanInput()
     BackHandler(onBack = onDone)
     LaunchedEffect(Unit) {
@@ -64,7 +61,7 @@ fun NicknameScreen(onDone: () -> Unit) {
             onDone = {
                 if (valid) {
                     s.settings.updateNickname(text)
-                    scope.launch { runCatching { s.leaderboard.rename(text) } }
+                    s.leaderboard.rename(text)
                     onDone()
                 }
             },

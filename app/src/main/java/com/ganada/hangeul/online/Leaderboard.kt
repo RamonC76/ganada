@@ -1,7 +1,9 @@
 package com.ganada.hangeul.online
 
 import android.content.Context
+import android.util.Log
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.credentials.ClearCredentialStateRequest
@@ -19,6 +21,10 @@ import com.google.firebase.firestore.FieldValue
 import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.Query
 import com.google.firebase.firestore.SetOptions
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.tasks.await
 import java.time.ZoneId
 import java.time.ZonedDateTime
@@ -62,6 +68,13 @@ class Leaderboard(context: Context) {
     }
 
     val signedIn: Boolean get() = account != null
+
+    /** Sube cada vez que el servidor ya tiene datos nuevos; las pantallas lo usan para recargar. */
+    var revision by mutableIntStateOf(0)
+        private set
+
+    /** Para escrituras que deben terminar aunque se cierre la pantalla que las pidió. */
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
 
     fun uid(): String? = if (available) auth.currentUser?.takeUnless { it.isAnonymous }?.uid else null
 
@@ -121,15 +134,28 @@ class Leaderboard(context: Context) {
             )
         }
         batch.commit().await()
+        revision++
     }
 
-    /** Cambia el apodo en los periodos vigentes. */
-    suspend fun rename(nickname: String) {
+    /**
+     * Cambia el apodo en los periodos vigentes donde ya hay registro.
+     * Corre en el alcance del Leaderboard: no se cancela al cerrar la pantalla del apodo.
+     */
+    fun rename(nickname: String) {
         val uid = uid() ?: return
-        val now = ZonedDateTime.now(ZONE)
-        for (p in Period.entries) {
-            val doc = entries(p, now).document(uid)
-            if (doc.get().await().exists()) doc.update("nickname", nickname).await()
+        scope.launch {
+            try {
+                val now = ZonedDateTime.now(ZONE)
+                val docs = Period.entries.map { entries(it, now).document(uid) }
+                    .filter { it.get().await().exists() }
+                if (docs.isEmpty()) return@launch
+                val batch = db.batch()
+                docs.forEach { batch.update(it, "nickname", nickname) }
+                batch.commit().await()
+                revision++
+            } catch (e: Exception) {
+                Log.w("Leaderboard", "No se pudo cambiar el apodo en el ranking", e)
+            }
         }
     }
 
