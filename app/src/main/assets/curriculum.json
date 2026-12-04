@@ -1,0 +1,5777 @@
+{
+ "levels": [
+  {
+   "id": "hangul",
+   "title": "한글",
+   "cefr": "",
+   "units": [
+    {
+     "id": "h_v1",
+     "title": "모음 1",
+     "emoji": "🔴",
+     "lessons": [
+      {
+       "id": "h_v1_l1",
+       "title": "ㅏ ㅓ ㅗ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "ㅏ",
+         "speak": "아",
+         "example": "아이",
+         "exampleEmoji": "👶",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "아",
+         "speak": "아",
+         "parts": [
+          "ㅇ",
+          "ㅏ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅏ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "아",
+         "answer": "ㅏ",
+         "options": [
+          "ㅣ",
+          "ㅓ",
+          "ㅡ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅓ",
+         "speak": "어",
+         "example": "어머니",
+         "exampleEmoji": "👩",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "어",
+         "speak": "어",
+         "parts": [
+          "ㅇ",
+          "ㅓ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅓ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "어",
+         "answer": "ㅓ",
+         "options": [
+          "ㅜ",
+          "ㅡ",
+          "ㅗ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅗ",
+         "speak": "오",
+         "example": "오이",
+         "exampleEmoji": "🥒",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "오",
+         "speak": "오",
+         "parts": [
+          "ㅇ",
+          "ㅗ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅗ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "오",
+         "answer": "ㅗ",
+         "options": [
+          "ㅡ",
+          "ㅜ",
+          "ㅏ"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "아",
+         "answer": "아"
+        },
+        {
+         "type": "listen_write",
+         "speak": "오",
+         "answer": "오"
+        },
+        {
+         "type": "listen_write",
+         "speak": "어",
+         "answer": "어"
+        },
+        {
+         "type": "speak",
+         "text": "아",
+         "emoji": ""
+        },
+        {
+         "type": "speak",
+         "text": "어",
+         "emoji": ""
+        },
+        {
+         "type": "speak",
+         "text": "오",
+         "emoji": ""
+        }
+       ]
+      },
+      {
+       "id": "h_v1_l2",
+       "title": "ㅜ ㅡ ㅣ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "ㅜ",
+         "speak": "우",
+         "example": "우산",
+         "exampleEmoji": "☂️",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "우",
+         "speak": "우",
+         "parts": [
+          "ㅇ",
+          "ㅜ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅜ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "우",
+         "answer": "ㅜ",
+         "options": [
+          "ㅗ",
+          "ㅡ",
+          "ㅣ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅡ",
+         "speak": "으",
+         "example": "그림",
+         "exampleEmoji": "🖼️",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "으",
+         "speak": "으",
+         "parts": [
+          "ㅇ",
+          "ㅡ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅡ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "으",
+         "answer": "ㅡ",
+         "options": [
+          "ㅓ",
+          "ㅗ",
+          "ㅜ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅣ",
+         "speak": "이",
+         "example": "이",
+         "exampleEmoji": "🦷",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "이",
+         "speak": "이",
+         "parts": [
+          "ㅇ",
+          "ㅣ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅣ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "이",
+         "answer": "ㅣ",
+         "options": [
+          "ㅓ",
+          "ㅗ",
+          "ㅏ"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "으",
+         "answer": "으"
+        },
+        {
+         "type": "listen_write",
+         "speak": "이",
+         "answer": "이"
+        },
+        {
+         "type": "listen_write",
+         "speak": "우",
+         "answer": "우"
+        },
+        {
+         "type": "speak",
+         "text": "우",
+         "emoji": ""
+        },
+        {
+         "type": "speak",
+         "text": "으",
+         "emoji": ""
+        },
+        {
+         "type": "speak",
+         "text": "이",
+         "emoji": ""
+        }
+       ]
+      }
+     ],
+     "test": {
+      "id": "h_v1_test",
+      "title": "시험",
+      "items": [
+       {
+        "type": "listen_choose",
+        "speak": "으",
+        "answer": "ㅡ",
+        "options": [
+         "ㅓ",
+         "ㅏ",
+         "ㅜ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "아",
+        "answer": "ㅏ",
+        "options": [
+         "ㅜ",
+         "ㅣ",
+         "ㅡ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "이",
+        "answer": "ㅣ",
+        "options": [
+         "ㅓ",
+         "ㅜ",
+         "ㅗ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "어",
+        "answer": "ㅓ",
+        "options": [
+         "ㅏ",
+         "ㅜ",
+         "ㅡ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "우",
+        "answer": "ㅜ",
+        "options": [
+         "ㅏ",
+         "ㅓ",
+         "ㅣ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "오",
+        "answer": "ㅗ",
+        "options": [
+         "ㅓ",
+         "ㅡ",
+         "ㅏ"
+        ]
+       },
+       {
+        "type": "listen_write",
+        "speak": "우",
+        "answer": "우"
+       },
+       {
+        "type": "listen_write",
+        "speak": "으",
+        "answer": "으"
+       },
+       {
+        "type": "listen_write",
+        "speak": "오",
+        "answer": "오"
+       },
+       {
+        "type": "listen_write",
+        "speak": "아",
+        "answer": "아"
+       },
+       {
+        "type": "listen_write",
+        "speak": "어",
+        "answer": "어"
+       },
+       {
+        "type": "listen_write",
+        "speak": "이",
+        "answer": "이"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅏ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅓ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅣ"
+       },
+       {
+        "type": "speak",
+        "text": "이",
+        "emoji": ""
+       },
+       {
+        "type": "speak",
+        "text": "어",
+        "emoji": ""
+       },
+       {
+        "type": "speak",
+        "text": "우",
+        "emoji": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "h_v2",
+     "title": "모음 2",
+     "emoji": "🟠",
+     "lessons": [
+      {
+       "id": "h_v2_l1",
+       "title": "ㅑ ㅕ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "ㅑ",
+         "speak": "야",
+         "example": "야구",
+         "exampleEmoji": "⚾",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "야",
+         "speak": "야",
+         "parts": [
+          "ㅇ",
+          "ㅑ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅑ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "야",
+         "answer": "ㅑ",
+         "options": [
+          "ㅕ",
+          "ㅡ",
+          "ㅠ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅕ",
+         "speak": "여",
+         "example": "여우",
+         "exampleEmoji": "🦊",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "여",
+         "speak": "여",
+         "parts": [
+          "ㅇ",
+          "ㅕ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅕ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "여",
+         "answer": "ㅕ",
+         "options": [
+          "ㅏ",
+          "ㅓ",
+          "ㅡ"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "여",
+         "answer": "여"
+        },
+        {
+         "type": "listen_write",
+         "speak": "야",
+         "answer": "야"
+        },
+        {
+         "type": "speak",
+         "text": "야",
+         "emoji": ""
+        },
+        {
+         "type": "speak",
+         "text": "여",
+         "emoji": ""
+        }
+       ]
+      },
+      {
+       "id": "h_v2_l2",
+       "title": "ㅛ ㅠ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "ㅛ",
+         "speak": "요",
+         "example": "요리",
+         "exampleEmoji": "🍳",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "요",
+         "speak": "요",
+         "parts": [
+          "ㅇ",
+          "ㅛ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅛ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "요",
+         "answer": "ㅛ",
+         "options": [
+          "ㅑ",
+          "ㅠ",
+          "ㅗ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅠ",
+         "speak": "유",
+         "example": "우유",
+         "exampleEmoji": "🥛",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "유",
+         "speak": "유",
+         "parts": [
+          "ㅇ",
+          "ㅠ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅠ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "유",
+         "answer": "ㅠ",
+         "options": [
+          "ㅑ",
+          "ㅛ",
+          "ㅓ"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "유",
+         "answer": "유"
+        },
+        {
+         "type": "listen_write",
+         "speak": "요",
+         "answer": "요"
+        },
+        {
+         "type": "speak",
+         "text": "요",
+         "emoji": ""
+        },
+        {
+         "type": "speak",
+         "text": "유",
+         "emoji": ""
+        }
+       ]
+      }
+     ],
+     "test": {
+      "id": "h_v2_test",
+      "title": "시험",
+      "items": [
+       {
+        "type": "listen_choose",
+        "speak": "요",
+        "answer": "ㅛ",
+        "options": [
+         "ㅏ",
+         "ㅗ",
+         "ㅕ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "유",
+        "answer": "ㅠ",
+        "options": [
+         "ㅣ",
+         "ㅛ",
+         "ㅏ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "여",
+        "answer": "ㅕ",
+        "options": [
+         "ㅓ",
+         "ㅛ",
+         "ㅏ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "야",
+        "answer": "ㅑ",
+        "options": [
+         "ㅛ",
+         "ㅜ",
+         "ㅡ"
+        ]
+       },
+       {
+        "type": "listen_write",
+        "speak": "유",
+        "answer": "유"
+       },
+       {
+        "type": "listen_write",
+        "speak": "야",
+        "answer": "야"
+       },
+       {
+        "type": "listen_write",
+        "speak": "여",
+        "answer": "여"
+       },
+       {
+        "type": "listen_write",
+        "speak": "요",
+        "answer": "요"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅑ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅛ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅠ"
+       },
+       {
+        "type": "speak",
+        "text": "여",
+        "emoji": ""
+       },
+       {
+        "type": "speak",
+        "text": "유",
+        "emoji": ""
+       },
+       {
+        "type": "speak",
+        "text": "야",
+        "emoji": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "h_c1",
+     "title": "자음 1",
+     "emoji": "🔵",
+     "lessons": [
+      {
+       "id": "h_c1_l1",
+       "title": "ㄱ ㄴ ㄷ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "ㄱ",
+         "speak": "기역",
+         "example": "가방",
+         "exampleEmoji": "👜",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㄱ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "기역",
+         "answer": "ㄱ",
+         "options": [
+          "ㄴ",
+          "ㄷ",
+          "ㄹ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㄴ",
+         "speak": "니은",
+         "example": "나무",
+         "exampleEmoji": "🌳",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㄴ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "니은",
+         "answer": "ㄴ",
+         "options": [
+          "ㄱ",
+          "ㄹ",
+          "ㄷ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㄷ",
+         "speak": "디귿",
+         "example": "다리",
+         "exampleEmoji": "🦵",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㄷ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "디귿",
+         "answer": "ㄷ",
+         "options": [
+          "ㅁ",
+          "ㄹ",
+          "ㄴ"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "니은",
+         "answer": "ㄴ"
+        },
+        {
+         "type": "listen_write",
+         "speak": "디귿",
+         "answer": "ㄷ"
+        },
+        {
+         "type": "listen_write",
+         "speak": "기역",
+         "answer": "ㄱ"
+        },
+        {
+         "type": "speak",
+         "text": "가방",
+         "emoji": "👜"
+        },
+        {
+         "type": "speak",
+         "text": "나무",
+         "emoji": "🌳"
+        },
+        {
+         "type": "speak",
+         "text": "다리",
+         "emoji": "🦵"
+        }
+       ]
+      },
+      {
+       "id": "h_c1_l2",
+       "title": "ㄹ ㅁ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "ㄹ",
+         "speak": "리을",
+         "example": "라면",
+         "exampleEmoji": "🍜",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㄹ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "리을",
+         "answer": "ㄹ",
+         "options": [
+          "ㄷ",
+          "ㄴ",
+          "ㅁ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅁ",
+         "speak": "미음",
+         "example": "모자",
+         "exampleEmoji": "🧢",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅁ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "미음",
+         "answer": "ㅁ",
+         "options": [
+          "ㄷ",
+          "ㄹ",
+          "ㄱ"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "미음",
+         "answer": "ㅁ"
+        },
+        {
+         "type": "listen_write",
+         "speak": "리을",
+         "answer": "ㄹ"
+        },
+        {
+         "type": "speak",
+         "text": "라면",
+         "emoji": "🍜"
+        },
+        {
+         "type": "speak",
+         "text": "모자",
+         "emoji": "🧢"
+        }
+       ]
+      }
+     ],
+     "test": {
+      "id": "h_c1_test",
+      "title": "시험",
+      "items": [
+       {
+        "type": "listen_choose",
+        "speak": "니은",
+        "answer": "ㄴ",
+        "options": [
+         "ㄹ",
+         "ㅁ",
+         "ㄷ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "리을",
+        "answer": "ㄹ",
+        "options": [
+         "ㄷ",
+         "ㄴ",
+         "ㅁ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "디귿",
+        "answer": "ㄷ",
+        "options": [
+         "ㄱ",
+         "ㅁ",
+         "ㄹ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "미음",
+        "answer": "ㅁ",
+        "options": [
+         "ㄱ",
+         "ㄴ",
+         "ㄹ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "기역",
+        "answer": "ㄱ",
+        "options": [
+         "ㄷ",
+         "ㄹ",
+         "ㄴ"
+        ]
+       },
+       {
+        "type": "listen_write",
+        "speak": "기역",
+        "answer": "ㄱ"
+       },
+       {
+        "type": "listen_write",
+        "speak": "디귿",
+        "answer": "ㄷ"
+       },
+       {
+        "type": "listen_write",
+        "speak": "니은",
+        "answer": "ㄴ"
+       },
+       {
+        "type": "listen_write",
+        "speak": "미음",
+        "answer": "ㅁ"
+       },
+       {
+        "type": "listen_write",
+        "speak": "리을",
+        "answer": "ㄹ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㄴ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅁ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㄹ"
+       },
+       {
+        "type": "speak",
+        "text": "라면",
+        "emoji": "🍜"
+       },
+       {
+        "type": "speak",
+        "text": "가방",
+        "emoji": "👜"
+       },
+       {
+        "type": "speak",
+        "text": "나무",
+        "emoji": "🌳"
+       }
+      ]
+     }
+    },
+    {
+     "id": "h_c2",
+     "title": "자음 2",
+     "emoji": "🟢",
+     "lessons": [
+      {
+       "id": "h_c2_l1",
+       "title": "ㅂ ㅅ ㅇ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "ㅂ",
+         "speak": "비읍",
+         "example": "바나나",
+         "exampleEmoji": "🍌",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅂ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "비읍",
+         "answer": "ㅂ",
+         "options": [
+          "ㄹ",
+          "ㅈ",
+          "ㅅ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅅ",
+         "speak": "시옷",
+         "example": "사과",
+         "exampleEmoji": "🍎",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅅ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "시옷",
+         "answer": "ㅅ",
+         "options": [
+          "ㄹ",
+          "ㄴ",
+          "ㅇ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅇ",
+         "speak": "이응",
+         "example": "오리",
+         "exampleEmoji": "🦆",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "아",
+         "speak": "아",
+         "parts": [
+          "ㅇ",
+          "ㅏ"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "오",
+         "speak": "오",
+         "parts": [
+          "ㅇ",
+          "ㅗ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅇ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "이응",
+         "answer": "ㅇ",
+         "options": [
+          "ㄷ",
+          "ㅎ",
+          "ㄱ"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "시옷",
+         "answer": "ㅅ"
+        },
+        {
+         "type": "listen_write",
+         "speak": "비읍",
+         "answer": "ㅂ"
+        },
+        {
+         "type": "listen_write",
+         "speak": "이응",
+         "answer": "ㅇ"
+        },
+        {
+         "type": "speak",
+         "text": "바나나",
+         "emoji": "🍌"
+        },
+        {
+         "type": "speak",
+         "text": "사과",
+         "emoji": "🍎"
+        },
+        {
+         "type": "speak",
+         "text": "오리",
+         "emoji": "🦆"
+        }
+       ]
+      },
+      {
+       "id": "h_c2_l2",
+       "title": "ㅈ ㅎ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "ㅈ",
+         "speak": "지읒",
+         "example": "자동차",
+         "exampleEmoji": "🚗",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅈ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "지읒",
+         "answer": "ㅈ",
+         "options": [
+          "ㅎ",
+          "ㅅ",
+          "ㄴ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅎ",
+         "speak": "히읗",
+         "example": "하마",
+         "exampleEmoji": "🦛",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅎ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "히읗",
+         "answer": "ㅎ",
+         "options": [
+          "ㄱ",
+          "ㄴ",
+          "ㅅ"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "지읒",
+         "answer": "ㅈ"
+        },
+        {
+         "type": "listen_write",
+         "speak": "히읗",
+         "answer": "ㅎ"
+        },
+        {
+         "type": "speak",
+         "text": "자동차",
+         "emoji": "🚗"
+        },
+        {
+         "type": "speak",
+         "text": "하마",
+         "emoji": "🦛"
+        }
+       ]
+      }
+     ],
+     "test": {
+      "id": "h_c2_test",
+      "title": "시험",
+      "items": [
+       {
+        "type": "listen_choose",
+        "speak": "지읒",
+        "answer": "ㅈ",
+        "options": [
+         "ㅁ",
+         "ㅅ",
+         "ㅂ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "이응",
+        "answer": "ㅇ",
+        "options": [
+         "ㄷ",
+         "ㅁ",
+         "ㄱ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "히읗",
+        "answer": "ㅎ",
+        "options": [
+         "ㄷ",
+         "ㄱ",
+         "ㅇ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "시옷",
+        "answer": "ㅅ",
+        "options": [
+         "ㅁ",
+         "ㅂ",
+         "ㅈ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "비읍",
+        "answer": "ㅂ",
+        "options": [
+         "ㄹ",
+         "ㄷ",
+         "ㄱ"
+        ]
+       },
+       {
+        "type": "listen_write",
+        "speak": "이응",
+        "answer": "ㅇ"
+       },
+       {
+        "type": "listen_write",
+        "speak": "히읗",
+        "answer": "ㅎ"
+       },
+       {
+        "type": "listen_write",
+        "speak": "지읒",
+        "answer": "ㅈ"
+       },
+       {
+        "type": "listen_write",
+        "speak": "시옷",
+        "answer": "ㅅ"
+       },
+       {
+        "type": "listen_write",
+        "speak": "비읍",
+        "answer": "ㅂ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅇ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅈ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅎ"
+       },
+       {
+        "type": "speak",
+        "text": "바나나",
+        "emoji": "🍌"
+       },
+       {
+        "type": "speak",
+        "text": "자동차",
+        "emoji": "🚗"
+       },
+       {
+        "type": "speak",
+        "text": "하마",
+        "emoji": "🦛"
+       }
+      ]
+     }
+    },
+    {
+     "id": "h_syl",
+     "title": "글자 만들기",
+     "emoji": "🧩",
+     "lessons": [
+      {
+       "id": "h_syl_l1",
+       "title": "가 나 다 라 마",
+       "items": [
+        {
+         "type": "build",
+         "text": "가",
+         "speak": "가",
+         "parts": [
+          "ㄱ",
+          "ㅏ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "가",
+         "answer": "가",
+         "options": [
+          "너",
+          "사",
+          "노"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "나",
+         "speak": "나",
+         "parts": [
+          "ㄴ",
+          "ㅏ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "나",
+         "answer": "나",
+         "options": [
+          "하",
+          "노",
+          "라"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "다",
+         "speak": "다",
+         "parts": [
+          "ㄷ",
+          "ㅏ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "다",
+         "answer": "다",
+         "options": [
+          "허",
+          "가",
+          "루"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "라",
+         "speak": "라",
+         "parts": [
+          "ㄹ",
+          "ㅏ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "라",
+         "answer": "라",
+         "options": [
+          "누",
+          "모",
+          "기"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "마",
+         "speak": "마",
+         "parts": [
+          "ㅁ",
+          "ㅏ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "마",
+         "answer": "마",
+         "options": [
+          "고",
+          "다",
+          "아"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "나",
+         "answer": "나"
+        },
+        {
+         "type": "listen_write",
+         "speak": "다",
+         "answer": "다"
+        },
+        {
+         "type": "listen_write",
+         "speak": "라",
+         "answer": "라"
+        },
+        {
+         "type": "listen_write",
+         "speak": "가",
+         "answer": "가"
+        },
+        {
+         "type": "listen_write",
+         "speak": "마",
+         "answer": "마"
+        },
+        {
+         "type": "intro",
+         "text": "나무",
+         "speak": "나무",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🌳"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🌳",
+         "answer": "나무"
+        },
+        {
+         "type": "speak",
+         "text": "나무",
+         "emoji": "🌳"
+        },
+        {
+         "type": "intro",
+         "text": "오리",
+         "speak": "오리",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🦆"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🦆",
+         "answer": "오리"
+        },
+        {
+         "type": "speak",
+         "text": "오리",
+         "emoji": "🦆"
+        }
+       ]
+      },
+      {
+       "id": "h_syl_l2",
+       "title": "고 노 도 로 모",
+       "items": [
+        {
+         "type": "build",
+         "text": "고",
+         "speak": "고",
+         "parts": [
+          "ㄱ",
+          "ㅗ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "고",
+         "answer": "고",
+         "options": [
+          "기",
+          "허",
+          "자"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "노",
+         "speak": "노",
+         "parts": [
+          "ㄴ",
+          "ㅗ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "노",
+         "answer": "노",
+         "options": [
+          "바",
+          "라",
+          "아"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "도",
+         "speak": "도",
+         "parts": [
+          "ㄷ",
+          "ㅗ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "도",
+         "answer": "도",
+         "options": [
+          "너",
+          "허",
+          "누"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "로",
+         "speak": "로",
+         "parts": [
+          "ㄹ",
+          "ㅗ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "로",
+         "answer": "로",
+         "options": [
+          "사",
+          "소",
+          "루"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "모",
+         "speak": "모",
+         "parts": [
+          "ㅁ",
+          "ㅗ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "모",
+         "answer": "모",
+         "options": [
+          "소",
+          "라",
+          "로"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "모",
+         "answer": "모"
+        },
+        {
+         "type": "listen_write",
+         "speak": "고",
+         "answer": "고"
+        },
+        {
+         "type": "listen_write",
+         "speak": "로",
+         "answer": "로"
+        },
+        {
+         "type": "listen_write",
+         "speak": "노",
+         "answer": "노"
+        },
+        {
+         "type": "listen_write",
+         "speak": "도",
+         "answer": "도"
+        },
+        {
+         "type": "intro",
+         "text": "모자",
+         "speak": "모자",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🧢"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🧢",
+         "answer": "모자"
+        },
+        {
+         "type": "speak",
+         "text": "모자",
+         "emoji": "🧢"
+        },
+        {
+         "type": "intro",
+         "text": "우유",
+         "speak": "우유",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🥛"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🥛",
+         "answer": "우유"
+        },
+        {
+         "type": "speak",
+         "text": "우유",
+         "emoji": "🥛"
+        }
+       ]
+      },
+      {
+       "id": "h_syl_l3",
+       "title": "바 사 아 자 하",
+       "items": [
+        {
+         "type": "build",
+         "text": "바",
+         "speak": "바",
+         "parts": [
+          "ㅂ",
+          "ㅏ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "바",
+         "answer": "바",
+         "options": [
+          "기",
+          "구",
+          "모"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "사",
+         "speak": "사",
+         "parts": [
+          "ㅅ",
+          "ㅏ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "사",
+         "answer": "사",
+         "options": [
+          "라",
+          "로",
+          "루"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "아",
+         "speak": "아",
+         "parts": [
+          "ㅇ",
+          "ㅏ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "아",
+         "answer": "아",
+         "options": [
+          "주",
+          "구",
+          "사"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "자",
+         "speak": "자",
+         "parts": [
+          "ㅈ",
+          "ㅏ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "자",
+         "answer": "자",
+         "options": [
+          "허",
+          "하",
+          "너"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "하",
+         "speak": "하",
+         "parts": [
+          "ㅎ",
+          "ㅏ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "하",
+         "answer": "하",
+         "options": [
+          "허",
+          "고",
+          "아"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "바",
+         "answer": "바"
+        },
+        {
+         "type": "listen_write",
+         "speak": "아",
+         "answer": "아"
+        },
+        {
+         "type": "listen_write",
+         "speak": "하",
+         "answer": "하"
+        },
+        {
+         "type": "listen_write",
+         "speak": "자",
+         "answer": "자"
+        },
+        {
+         "type": "listen_write",
+         "speak": "사",
+         "answer": "사"
+        },
+        {
+         "type": "intro",
+         "text": "다리",
+         "speak": "다리",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🦵"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🦵",
+         "answer": "다리"
+        },
+        {
+         "type": "speak",
+         "text": "다리",
+         "emoji": "🦵"
+        },
+        {
+         "type": "intro",
+         "text": "나비",
+         "speak": "나비",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🦋"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🦋",
+         "answer": "나비"
+        },
+        {
+         "type": "speak",
+         "text": "나비",
+         "emoji": "🦋"
+        }
+       ]
+      },
+      {
+       "id": "h_syl_l4",
+       "title": "구 누 두 루 무",
+       "items": [
+        {
+         "type": "build",
+         "text": "구",
+         "speak": "구",
+         "parts": [
+          "ㄱ",
+          "ㅜ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "구",
+         "answer": "구",
+         "options": [
+          "두",
+          "고",
+          "너"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "누",
+         "speak": "누",
+         "parts": [
+          "ㄴ",
+          "ㅜ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "누",
+         "answer": "누",
+         "options": [
+          "모",
+          "고",
+          "주"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "두",
+         "speak": "두",
+         "parts": [
+          "ㄷ",
+          "ㅜ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "두",
+         "answer": "두",
+         "options": [
+          "모",
+          "도",
+          "로"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "루",
+         "speak": "루",
+         "parts": [
+          "ㄹ",
+          "ㅜ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "루",
+         "answer": "루",
+         "options": [
+          "다",
+          "무",
+          "너"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "무",
+         "speak": "무",
+         "parts": [
+          "ㅁ",
+          "ㅜ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "무",
+         "answer": "무",
+         "options": [
+          "허",
+          "로",
+          "가"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "두",
+         "answer": "두"
+        },
+        {
+         "type": "listen_write",
+         "speak": "무",
+         "answer": "무"
+        },
+        {
+         "type": "listen_write",
+         "speak": "루",
+         "answer": "루"
+        },
+        {
+         "type": "listen_write",
+         "speak": "구",
+         "answer": "구"
+        },
+        {
+         "type": "listen_write",
+         "speak": "누",
+         "answer": "누"
+        },
+        {
+         "type": "intro",
+         "text": "거미",
+         "speak": "거미",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🕷️"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🕷️",
+         "answer": "거미"
+        },
+        {
+         "type": "speak",
+         "text": "거미",
+         "emoji": "🕷️"
+        },
+        {
+         "type": "intro",
+         "text": "고기",
+         "speak": "고기",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🥩"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🥩",
+         "answer": "고기"
+        },
+        {
+         "type": "speak",
+         "text": "고기",
+         "emoji": "🥩"
+        }
+       ]
+      },
+      {
+       "id": "h_syl_l5",
+       "title": "기 너 소 주 허",
+       "items": [
+        {
+         "type": "build",
+         "text": "기",
+         "speak": "기",
+         "parts": [
+          "ㄱ",
+          "ㅣ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "기",
+         "answer": "기",
+         "options": [
+          "사",
+          "구",
+          "누"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "너",
+         "speak": "너",
+         "parts": [
+          "ㄴ",
+          "ㅓ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "너",
+         "answer": "너",
+         "options": [
+          "기",
+          "무",
+          "하"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "소",
+         "speak": "소",
+         "parts": [
+          "ㅅ",
+          "ㅗ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "소",
+         "answer": "소",
+         "options": [
+          "바",
+          "고",
+          "다"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "주",
+         "speak": "주",
+         "parts": [
+          "ㅈ",
+          "ㅜ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "주",
+         "answer": "주",
+         "options": [
+          "기",
+          "사",
+          "라"
+         ]
+        },
+        {
+         "type": "build",
+         "text": "허",
+         "speak": "허",
+         "parts": [
+          "ㅎ",
+          "ㅓ"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "허",
+         "answer": "허",
+         "options": [
+          "나",
+          "마",
+          "고"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "소",
+         "answer": "소"
+        },
+        {
+         "type": "listen_write",
+         "speak": "너",
+         "answer": "너"
+        },
+        {
+         "type": "listen_write",
+         "speak": "기",
+         "answer": "기"
+        },
+        {
+         "type": "listen_write",
+         "speak": "허",
+         "answer": "허"
+        },
+        {
+         "type": "listen_write",
+         "speak": "주",
+         "answer": "주"
+        },
+        {
+         "type": "intro",
+         "text": "구두",
+         "speak": "구두",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "👞"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "👞",
+         "answer": "구두"
+        },
+        {
+         "type": "speak",
+         "text": "구두",
+         "emoji": "👞"
+        },
+        {
+         "type": "intro",
+         "text": "지도",
+         "speak": "지도",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🗺️"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🗺️",
+         "answer": "지도"
+        },
+        {
+         "type": "speak",
+         "text": "지도",
+         "emoji": "🗺️"
+        }
+       ]
+      }
+     ],
+     "test": {
+      "id": "h_syl_test",
+      "title": "시험",
+      "items": [
+       {
+        "type": "listen_write",
+        "speak": "하",
+        "answer": "하"
+       },
+       {
+        "type": "listen_write",
+        "speak": "누",
+        "answer": "누"
+       },
+       {
+        "type": "listen_write",
+        "speak": "무",
+        "answer": "무"
+       },
+       {
+        "type": "listen_write",
+        "speak": "고",
+        "answer": "고"
+       },
+       {
+        "type": "listen_write",
+        "speak": "다",
+        "answer": "다"
+       },
+       {
+        "type": "listen_write",
+        "speak": "모",
+        "answer": "모"
+       },
+       {
+        "type": "listen_choose",
+        "speak": "루",
+        "answer": "루",
+        "options": [
+         "나",
+         "주",
+         "모"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "누",
+        "answer": "누",
+        "options": [
+         "모",
+         "기",
+         "하"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "사",
+        "answer": "사",
+        "options": [
+         "모",
+         "바",
+         "로"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "두",
+        "answer": "두",
+        "options": [
+         "고",
+         "바",
+         "주"
+        ]
+       },
+       {
+        "type": "text_picture",
+        "text": "오리",
+        "speak": "오리",
+        "answer": "🦆",
+        "options": [
+         "🦋",
+         "🥛",
+         "🌳"
+        ]
+       },
+       {
+        "type": "text_picture",
+        "text": "나무",
+        "speak": "나무",
+        "answer": "🌳",
+        "options": [
+         "🥛",
+         "🗺️",
+         "🥩"
+        ]
+       },
+       {
+        "type": "text_picture",
+        "text": "다리",
+        "speak": "다리",
+        "answer": "🦵",
+        "options": [
+         "🦋",
+         "🧢",
+         "🌳"
+        ]
+       },
+       {
+        "type": "text_picture",
+        "text": "고기",
+        "speak": "고기",
+        "answer": "🥩",
+        "options": [
+         "🥛",
+         "🧢",
+         "🗺️"
+        ]
+       },
+       {
+        "type": "picture_write",
+        "emoji": "👞",
+        "answer": "구두"
+       },
+       {
+        "type": "picture_write",
+        "emoji": "🌳",
+        "answer": "나무"
+       },
+       {
+        "type": "picture_write",
+        "emoji": "🥛",
+        "answer": "우유"
+       },
+       {
+        "type": "speak",
+        "text": "나비",
+        "emoji": "🦋"
+       },
+       {
+        "type": "speak",
+        "text": "나무",
+        "emoji": "🌳"
+       },
+       {
+        "type": "speak",
+        "text": "고기",
+        "emoji": "🥩"
+       }
+      ]
+     }
+    },
+    {
+     "id": "h_c3",
+     "title": "거센소리",
+     "emoji": "💨",
+     "lessons": [
+      {
+       "id": "h_c3_l1",
+       "title": "ㅋ ㅌ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "ㅋ",
+         "speak": "키읔",
+         "example": "코끼리",
+         "exampleEmoji": "🐘",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅋ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "키읔",
+         "answer": "ㅋ",
+         "options": [
+          "ㄴ",
+          "ㄷ",
+          "ㅍ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅌ",
+         "speak": "티읕",
+         "example": "토끼",
+         "exampleEmoji": "🐰",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅌ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "티읕",
+         "answer": "ㅌ",
+         "options": [
+          "ㅍ",
+          "ㅋ",
+          "ㄷ"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "티읕",
+         "answer": "ㅌ"
+        },
+        {
+         "type": "listen_write",
+         "speak": "키읔",
+         "answer": "ㅋ"
+        },
+        {
+         "type": "speak",
+         "text": "코끼리",
+         "emoji": "🐘"
+        },
+        {
+         "type": "speak",
+         "text": "토끼",
+         "emoji": "🐰"
+        }
+       ]
+      },
+      {
+       "id": "h_c3_l2",
+       "title": "ㅍ ㅊ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "ㅍ",
+         "speak": "피읖",
+         "example": "포도",
+         "exampleEmoji": "🍇",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅍ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "피읖",
+         "answer": "ㅍ",
+         "options": [
+          "ㄴ",
+          "ㄹ",
+          "ㅅ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅊ",
+         "speak": "치읓",
+         "example": "치즈",
+         "exampleEmoji": "🧀",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅊ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "치읓",
+         "answer": "ㅊ",
+         "options": [
+          "ㅈ",
+          "ㅋ",
+          "ㅌ"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "피읖",
+         "answer": "ㅍ"
+        },
+        {
+         "type": "listen_write",
+         "speak": "치읓",
+         "answer": "ㅊ"
+        },
+        {
+         "type": "speak",
+         "text": "포도",
+         "emoji": "🍇"
+        },
+        {
+         "type": "speak",
+         "text": "치즈",
+         "emoji": "🧀"
+        }
+       ]
+      }
+     ],
+     "test": {
+      "id": "h_c3_test",
+      "title": "시험",
+      "items": [
+       {
+        "type": "listen_choose",
+        "speak": "키읔",
+        "answer": "ㅋ",
+        "options": [
+         "ㅊ",
+         "ㅁ",
+         "ㄷ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "치읓",
+        "answer": "ㅊ",
+        "options": [
+         "ㅇ",
+         "ㅍ",
+         "ㄱ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "피읖",
+        "answer": "ㅍ",
+        "options": [
+         "ㅇ",
+         "ㅁ",
+         "ㅋ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "티읕",
+        "answer": "ㅌ",
+        "options": [
+         "ㅁ",
+         "ㅂ",
+         "ㅇ"
+        ]
+       },
+       {
+        "type": "listen_write",
+        "speak": "치읓",
+        "answer": "ㅊ"
+       },
+       {
+        "type": "listen_write",
+        "speak": "피읖",
+        "answer": "ㅍ"
+       },
+       {
+        "type": "listen_write",
+        "speak": "키읔",
+        "answer": "ㅋ"
+       },
+       {
+        "type": "listen_write",
+        "speak": "티읕",
+        "answer": "ㅌ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅋ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅊ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅍ"
+       },
+       {
+        "type": "speak",
+        "text": "치즈",
+        "emoji": "🧀"
+       },
+       {
+        "type": "speak",
+        "text": "토끼",
+        "emoji": "🐰"
+       },
+       {
+        "type": "speak",
+        "text": "포도",
+        "emoji": "🍇"
+       }
+      ]
+     }
+    },
+    {
+     "id": "h_c4",
+     "title": "된소리",
+     "emoji": "💪",
+     "lessons": [
+      {
+       "id": "h_c4_l1",
+       "title": "ㄲ ㄸ ㅃ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "ㄲ",
+         "speak": "쌍기역",
+         "example": "꽃",
+         "exampleEmoji": "🌸",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㄲ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "쌍기역",
+         "answer": "ㄲ",
+         "options": [
+          "ㅊ",
+          "ㅇ",
+          "ㄱ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㄸ",
+         "speak": "쌍디귿",
+         "example": "딸기",
+         "exampleEmoji": "🍓",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㄸ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "쌍디귿",
+         "answer": "ㄸ",
+         "options": [
+          "ㅉ",
+          "ㅂ",
+          "ㄱ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅃ",
+         "speak": "쌍비읍",
+         "example": "빵",
+         "exampleEmoji": "🍞",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅃ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "쌍비읍",
+         "answer": "ㅃ",
+         "options": [
+          "ㅁ",
+          "ㅊ",
+          "ㅅ"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "쌍기역",
+         "answer": "ㄲ"
+        },
+        {
+         "type": "listen_write",
+         "speak": "쌍디귿",
+         "answer": "ㄸ"
+        },
+        {
+         "type": "listen_write",
+         "speak": "쌍비읍",
+         "answer": "ㅃ"
+        },
+        {
+         "type": "speak",
+         "text": "꽃",
+         "emoji": "🌸"
+        },
+        {
+         "type": "speak",
+         "text": "딸기",
+         "emoji": "🍓"
+        },
+        {
+         "type": "speak",
+         "text": "빵",
+         "emoji": "🍞"
+        }
+       ]
+      },
+      {
+       "id": "h_c4_l2",
+       "title": "ㅆ ㅉ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "ㅆ",
+         "speak": "쌍시옷",
+         "example": "쌀",
+         "exampleEmoji": "🍚",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅆ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "쌍시옷",
+         "answer": "ㅆ",
+         "options": [
+          "ㅃ",
+          "ㅌ",
+          "ㄴ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅉ",
+         "speak": "쌍지읒",
+         "example": "찌개",
+         "exampleEmoji": "🍲",
+         "emoji": ""
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅉ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "쌍지읒",
+         "answer": "ㅉ",
+         "options": [
+          "ㅋ",
+          "ㅊ",
+          "ㅁ"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "쌍지읒",
+         "answer": "ㅉ"
+        },
+        {
+         "type": "listen_write",
+         "speak": "쌍시옷",
+         "answer": "ㅆ"
+        },
+        {
+         "type": "speak",
+         "text": "쌀",
+         "emoji": "🍚"
+        },
+        {
+         "type": "speak",
+         "text": "찌개",
+         "emoji": "🍲"
+        }
+       ]
+      }
+     ],
+     "test": {
+      "id": "h_c4_test",
+      "title": "시험",
+      "items": [
+       {
+        "type": "listen_choose",
+        "speak": "쌍지읒",
+        "answer": "ㅉ",
+        "options": [
+         "ㅋ",
+         "ㄲ",
+         "ㅈ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "쌍디귿",
+        "answer": "ㄸ",
+        "options": [
+         "ㄱ",
+         "ㅉ",
+         "ㅎ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "쌍시옷",
+        "answer": "ㅆ",
+        "options": [
+         "ㄹ",
+         "ㅉ",
+         "ㅎ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "쌍기역",
+        "answer": "ㄲ",
+        "options": [
+         "ㅃ",
+         "ㅇ",
+         "ㄱ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "쌍비읍",
+        "answer": "ㅃ",
+        "options": [
+         "ㅅ",
+         "ㄷ",
+         "ㄹ"
+        ]
+       },
+       {
+        "type": "listen_write",
+        "speak": "쌍디귿",
+        "answer": "ㄸ"
+       },
+       {
+        "type": "listen_write",
+        "speak": "쌍지읒",
+        "answer": "ㅉ"
+       },
+       {
+        "type": "listen_write",
+        "speak": "쌍기역",
+        "answer": "ㄲ"
+       },
+       {
+        "type": "listen_write",
+        "speak": "쌍비읍",
+        "answer": "ㅃ"
+       },
+       {
+        "type": "listen_write",
+        "speak": "쌍시옷",
+        "answer": "ㅆ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅉ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㄲ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅃ"
+       },
+       {
+        "type": "speak",
+        "text": "빵",
+        "emoji": "🍞"
+       },
+       {
+        "type": "speak",
+        "text": "딸기",
+        "emoji": "🍓"
+       },
+       {
+        "type": "speak",
+        "text": "쌀",
+        "emoji": "🍚"
+       }
+      ]
+     }
+    },
+    {
+     "id": "h_v3",
+     "title": "모음 3",
+     "emoji": "🟣",
+     "lessons": [
+      {
+       "id": "h_v3_l1",
+       "title": "ㅐ ㅔ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "ㅐ",
+         "speak": "애",
+         "example": "개",
+         "exampleEmoji": "🐕",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "애",
+         "speak": "애",
+         "parts": [
+          "ㅇ",
+          "ㅐ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅐ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "애",
+         "answer": "ㅐ",
+         "options": [
+          "ㅞ",
+          "ㅖ",
+          "ㅔ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅔ",
+         "speak": "에",
+         "example": "게",
+         "exampleEmoji": "🦀",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "에",
+         "speak": "에",
+         "parts": [
+          "ㅇ",
+          "ㅔ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅔ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "에",
+         "answer": "ㅔ",
+         "options": [
+          "ㅠ",
+          "ㅞ",
+          "ㅐ"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "에",
+         "answer": "에"
+        },
+        {
+         "type": "listen_write",
+         "speak": "애",
+         "answer": "애"
+        },
+        {
+         "type": "speak",
+         "text": "애",
+         "emoji": ""
+        },
+        {
+         "type": "speak",
+         "text": "에",
+         "emoji": ""
+        }
+       ]
+      },
+      {
+       "id": "h_v3_l2",
+       "title": "ㅒ ㅖ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "ㅒ",
+         "speak": "얘",
+         "example": "얘기",
+         "exampleEmoji": "💬",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "얘",
+         "speak": "얘",
+         "parts": [
+          "ㅇ",
+          "ㅒ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅒ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "얘",
+         "answer": "ㅒ",
+         "options": [
+          "ㅡ",
+          "ㅐ",
+          "ㅘ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅖ",
+         "speak": "예",
+         "example": "시계",
+         "exampleEmoji": "⏰",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "예",
+         "speak": "예",
+         "parts": [
+          "ㅇ",
+          "ㅖ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅖ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "예",
+         "answer": "ㅖ",
+         "options": [
+          "ㅚ",
+          "ㅞ",
+          "ㅡ"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "예",
+         "answer": "예"
+        },
+        {
+         "type": "listen_write",
+         "speak": "얘",
+         "answer": "얘"
+        },
+        {
+         "type": "speak",
+         "text": "얘",
+         "emoji": ""
+        },
+        {
+         "type": "speak",
+         "text": "예",
+         "emoji": ""
+        }
+       ]
+      }
+     ],
+     "test": {
+      "id": "h_v3_test",
+      "title": "시험",
+      "items": [
+       {
+        "type": "listen_choose",
+        "speak": "에",
+        "answer": "ㅔ",
+        "options": [
+         "ㅗ",
+         "ㅒ",
+         "ㅢ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "예",
+        "answer": "ㅖ",
+        "options": [
+         "ㅗ",
+         "ㅔ",
+         "ㅓ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "애",
+        "answer": "ㅐ",
+        "options": [
+         "ㅣ",
+         "ㅞ",
+         "ㅜ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "얘",
+        "answer": "ㅒ",
+        "options": [
+         "ㅣ",
+         "ㅝ",
+         "ㅕ"
+        ]
+       },
+       {
+        "type": "listen_write",
+        "speak": "예",
+        "answer": "예"
+       },
+       {
+        "type": "listen_write",
+        "speak": "애",
+        "answer": "애"
+       },
+       {
+        "type": "listen_write",
+        "speak": "에",
+        "answer": "에"
+       },
+       {
+        "type": "listen_write",
+        "speak": "얘",
+        "answer": "얘"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅖ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅒ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅐ"
+       },
+       {
+        "type": "speak",
+        "text": "애",
+        "emoji": ""
+       },
+       {
+        "type": "speak",
+        "text": "예",
+        "emoji": ""
+       },
+       {
+        "type": "speak",
+        "text": "에",
+        "emoji": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "h_v4",
+     "title": "모음 4",
+     "emoji": "🟤",
+     "lessons": [
+      {
+       "id": "h_v4_l1",
+       "title": "ㅘ ㅙ ㅚ ㅝ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "ㅘ",
+         "speak": "와",
+         "example": "과자",
+         "exampleEmoji": "🍪",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "와",
+         "speak": "와",
+         "parts": [
+          "ㅇ",
+          "ㅘ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅘ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "와",
+         "answer": "ㅘ",
+         "options": [
+          "ㅠ",
+          "ㅜ",
+          "ㅓ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅙ",
+         "speak": "왜",
+         "example": "돼지",
+         "exampleEmoji": "🐷",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "왜",
+         "speak": "왜",
+         "parts": [
+          "ㅇ",
+          "ㅙ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅙ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "왜",
+         "answer": "ㅙ",
+         "options": [
+          "ㅕ",
+          "ㅣ",
+          "ㅑ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅚ",
+         "speak": "외",
+         "example": "회사",
+         "exampleEmoji": "🏢",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "외",
+         "speak": "외",
+         "parts": [
+          "ㅇ",
+          "ㅚ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅚ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "외",
+         "answer": "ㅚ",
+         "options": [
+          "ㅝ",
+          "ㅢ",
+          "ㅑ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅝ",
+         "speak": "워",
+         "example": "원숭이",
+         "exampleEmoji": "🐒",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "워",
+         "speak": "워",
+         "parts": [
+          "ㅇ",
+          "ㅝ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅝ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "워",
+         "answer": "ㅝ",
+         "options": [
+          "ㅕ",
+          "ㅡ",
+          "ㅚ"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "워",
+         "answer": "워"
+        },
+        {
+         "type": "listen_write",
+         "speak": "왜",
+         "answer": "왜"
+        },
+        {
+         "type": "listen_write",
+         "speak": "와",
+         "answer": "와"
+        },
+        {
+         "type": "listen_write",
+         "speak": "외",
+         "answer": "외"
+        },
+        {
+         "type": "speak",
+         "text": "와",
+         "emoji": ""
+        },
+        {
+         "type": "speak",
+         "text": "왜",
+         "emoji": ""
+        },
+        {
+         "type": "speak",
+         "text": "외",
+         "emoji": ""
+        },
+        {
+         "type": "speak",
+         "text": "워",
+         "emoji": ""
+        }
+       ]
+      },
+      {
+       "id": "h_v4_l2",
+       "title": "ㅞ ㅟ ㅢ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "ㅞ",
+         "speak": "웨",
+         "example": "웨이터",
+         "exampleEmoji": "🤵",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "웨",
+         "speak": "웨",
+         "parts": [
+          "ㅇ",
+          "ㅞ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅞ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "웨",
+         "answer": "ㅞ",
+         "options": [
+          "ㅠ",
+          "ㅔ",
+          "ㅒ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅟ",
+         "speak": "위",
+         "example": "가위",
+         "exampleEmoji": "✂️",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "위",
+         "speak": "위",
+         "parts": [
+          "ㅇ",
+          "ㅟ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅟ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "위",
+         "answer": "ㅟ",
+         "options": [
+          "ㅠ",
+          "ㅏ",
+          "ㅑ"
+         ]
+        },
+        {
+         "type": "intro",
+         "text": "ㅢ",
+         "speak": "의",
+         "example": "의자",
+         "exampleEmoji": "🪑",
+         "emoji": ""
+        },
+        {
+         "type": "build",
+         "text": "의",
+         "speak": "의",
+         "parts": [
+          "ㅇ",
+          "ㅢ"
+         ]
+        },
+        {
+         "type": "look_write",
+         "answer": "ㅢ"
+        },
+        {
+         "type": "listen_choose",
+         "speak": "의",
+         "answer": "ㅢ",
+         "options": [
+          "ㅏ",
+          "ㅝ",
+          "ㅑ"
+         ]
+        },
+        {
+         "type": "listen_write",
+         "speak": "웨",
+         "answer": "웨"
+        },
+        {
+         "type": "listen_write",
+         "speak": "의",
+         "answer": "의"
+        },
+        {
+         "type": "listen_write",
+         "speak": "위",
+         "answer": "위"
+        },
+        {
+         "type": "speak",
+         "text": "웨",
+         "emoji": ""
+        },
+        {
+         "type": "speak",
+         "text": "위",
+         "emoji": ""
+        },
+        {
+         "type": "speak",
+         "text": "의",
+         "emoji": ""
+        }
+       ]
+      }
+     ],
+     "test": {
+      "id": "h_v4_test",
+      "title": "시험",
+      "items": [
+       {
+        "type": "listen_choose",
+        "speak": "워",
+        "answer": "ㅝ",
+        "options": [
+         "ㅟ",
+         "ㅣ",
+         "ㅑ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "의",
+        "answer": "ㅢ",
+        "options": [
+         "ㅝ",
+         "ㅔ",
+         "ㅒ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "웨",
+        "answer": "ㅞ",
+        "options": [
+         "ㅝ",
+         "ㅔ",
+         "ㅓ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "외",
+        "answer": "ㅚ",
+        "options": [
+         "ㅘ",
+         "ㅐ",
+         "ㅓ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "위",
+        "answer": "ㅟ",
+        "options": [
+         "ㅕ",
+         "ㅗ",
+         "ㅓ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "와",
+        "answer": "ㅘ",
+        "options": [
+         "ㅗ",
+         "ㅙ",
+         "ㅖ"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "왜",
+        "answer": "ㅙ",
+        "options": [
+         "ㅓ",
+         "ㅏ",
+         "ㅝ"
+        ]
+       },
+       {
+        "type": "listen_write",
+        "speak": "의",
+        "answer": "의"
+       },
+       {
+        "type": "listen_write",
+        "speak": "왜",
+        "answer": "왜"
+       },
+       {
+        "type": "listen_write",
+        "speak": "위",
+        "answer": "위"
+       },
+       {
+        "type": "listen_write",
+        "speak": "웨",
+        "answer": "웨"
+       },
+       {
+        "type": "listen_write",
+        "speak": "외",
+        "answer": "외"
+       },
+       {
+        "type": "listen_write",
+        "speak": "와",
+        "answer": "와"
+       },
+       {
+        "type": "listen_write",
+        "speak": "워",
+        "answer": "워"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅙ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅘ"
+       },
+       {
+        "type": "look_write",
+        "answer": "ㅢ"
+       },
+       {
+        "type": "speak",
+        "text": "워",
+        "emoji": ""
+       },
+       {
+        "type": "speak",
+        "text": "와",
+        "emoji": ""
+       },
+       {
+        "type": "speak",
+        "text": "웨",
+        "emoji": ""
+       }
+      ]
+     }
+    },
+    {
+     "id": "h_bat",
+     "title": "받침",
+     "emoji": "🏠",
+     "lessons": [
+      {
+       "id": "h_bat_l1",
+       "title": "ㄱ ㄴ ㄹ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "책",
+         "speak": "책",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "📖"
+        },
+        {
+         "type": "listen_write",
+         "speak": "책",
+         "answer": "책"
+        },
+        {
+         "type": "intro",
+         "text": "산",
+         "speak": "산",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "⛰️"
+        },
+        {
+         "type": "listen_write",
+         "speak": "산",
+         "answer": "산"
+        },
+        {
+         "type": "intro",
+         "text": "달",
+         "speak": "달",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🌙"
+        },
+        {
+         "type": "listen_write",
+         "speak": "달",
+         "answer": "달"
+        },
+        {
+         "type": "intro",
+         "text": "물",
+         "speak": "물",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "💧"
+        },
+        {
+         "type": "listen_write",
+         "speak": "물",
+         "answer": "물"
+        },
+        {
+         "type": "text_picture",
+         "text": "물",
+         "speak": "물",
+         "answer": "💧",
+         "options": [
+          "✏️",
+          "🚪",
+          "⚽"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "산",
+         "speak": "산",
+         "answer": "⛰️",
+         "options": [
+          "⚽",
+          "👕",
+          "☀️"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "달",
+         "speak": "달",
+         "answer": "🌙",
+         "options": [
+          "🍉",
+          "👜",
+          "☀️"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "책",
+         "speak": "책",
+         "answer": "📖",
+         "options": [
+          "🚪",
+          "🌙",
+          "🌸"
+         ]
+        },
+        {
+         "type": "picture_write",
+         "emoji": "⛰️",
+         "answer": "산"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🌙",
+         "answer": "달"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "💧",
+         "answer": "물"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "📖",
+         "answer": "책"
+        },
+        {
+         "type": "speak",
+         "text": "책",
+         "emoji": "📖"
+        },
+        {
+         "type": "speak",
+         "text": "산",
+         "emoji": "⛰️"
+        },
+        {
+         "type": "speak",
+         "text": "달",
+         "emoji": "🌙"
+        },
+        {
+         "type": "speak",
+         "text": "물",
+         "emoji": "💧"
+        }
+       ]
+      },
+      {
+       "id": "h_bat_l2",
+       "title": "ㅁ ㅂ ㅇ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "곰",
+         "speak": "곰",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🐻"
+        },
+        {
+         "type": "listen_write",
+         "speak": "곰",
+         "answer": "곰"
+        },
+        {
+         "type": "intro",
+         "text": "밥",
+         "speak": "밥",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🍚"
+        },
+        {
+         "type": "listen_write",
+         "speak": "밥",
+         "answer": "밥"
+        },
+        {
+         "type": "intro",
+         "text": "공",
+         "speak": "공",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "⚽"
+        },
+        {
+         "type": "listen_write",
+         "speak": "공",
+         "answer": "공"
+        },
+        {
+         "type": "intro",
+         "text": "방",
+         "speak": "방",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🚪"
+        },
+        {
+         "type": "listen_write",
+         "speak": "방",
+         "answer": "방"
+        },
+        {
+         "type": "text_picture",
+         "text": "방",
+         "speak": "방",
+         "answer": "🚪",
+         "options": [
+          "✏️",
+          "👜",
+          "👕"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "밥",
+         "speak": "밥",
+         "answer": "🍚",
+         "options": [
+          "🌾",
+          "⛰️",
+          "🍉"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "곰",
+         "speak": "곰",
+         "answer": "🐻",
+         "options": [
+          "☀️",
+          "🌙",
+          "🚪"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "공",
+         "speak": "공",
+         "answer": "⚽",
+         "options": [
+          "🍚",
+          "🌙",
+          "🌾"
+         ]
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🍚",
+         "answer": "밥"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🐻",
+         "answer": "곰"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "⚽",
+         "answer": "공"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🚪",
+         "answer": "방"
+        },
+        {
+         "type": "speak",
+         "text": "곰",
+         "emoji": "🐻"
+        },
+        {
+         "type": "speak",
+         "text": "밥",
+         "emoji": "🍚"
+        },
+        {
+         "type": "speak",
+         "text": "공",
+         "emoji": "⚽"
+        },
+        {
+         "type": "speak",
+         "text": "방",
+         "emoji": "🚪"
+        }
+       ]
+      },
+      {
+       "id": "h_bat_l3",
+       "title": "ㄷ ㅅ ㅈ ㅊ ㅌ",
+       "items": [
+        {
+         "type": "intro",
+         "text": "옷",
+         "speak": "옷",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "👕"
+        },
+        {
+         "type": "listen_write",
+         "speak": "옷",
+         "answer": "옷"
+        },
+        {
+         "type": "intro",
+         "text": "꽃",
+         "speak": "꽃",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🌸"
+        },
+        {
+         "type": "listen_write",
+         "speak": "꽃",
+         "answer": "꽃"
+        },
+        {
+         "type": "intro",
+         "text": "낮",
+         "speak": "낮",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "☀️"
+        },
+        {
+         "type": "listen_write",
+         "speak": "낮",
+         "answer": "낮"
+        },
+        {
+         "type": "intro",
+         "text": "밭",
+         "speak": "밭",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🌾"
+        },
+        {
+         "type": "listen_write",
+         "speak": "밭",
+         "answer": "밭"
+        },
+        {
+         "type": "text_picture",
+         "text": "꽃",
+         "speak": "꽃",
+         "answer": "🌸",
+         "options": [
+          "👜",
+          "🚪",
+          "🍉"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "밭",
+         "speak": "밭",
+         "answer": "🌾",
+         "options": [
+          "🌙",
+          "🍚",
+          "⛰️"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "낮",
+         "speak": "낮",
+         "answer": "☀️",
+         "options": [
+          "🐻",
+          "🍉",
+          "✏️"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "옷",
+         "speak": "옷",
+         "answer": "👕",
+         "options": [
+          "🐻",
+          "🍚",
+          "⚽"
+         ]
+        },
+        {
+         "type": "picture_write",
+         "emoji": "☀️",
+         "answer": "낮"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🌾",
+         "answer": "밭"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🌸",
+         "answer": "꽃"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "👕",
+         "answer": "옷"
+        },
+        {
+         "type": "speak",
+         "text": "옷",
+         "emoji": "👕"
+        },
+        {
+         "type": "speak",
+         "text": "꽃",
+         "emoji": "🌸"
+        },
+        {
+         "type": "speak",
+         "text": "낮",
+         "emoji": "☀️"
+        },
+        {
+         "type": "speak",
+         "text": "밭",
+         "emoji": "🌾"
+        }
+       ]
+      },
+      {
+       "id": "h_bat_l4",
+       "title": "낱말",
+       "items": [
+        {
+         "type": "intro",
+         "text": "수박",
+         "speak": "수박",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🍉"
+        },
+        {
+         "type": "listen_write",
+         "speak": "수박",
+         "answer": "수박"
+        },
+        {
+         "type": "intro",
+         "text": "사람",
+         "speak": "사람",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🧍"
+        },
+        {
+         "type": "listen_write",
+         "speak": "사람",
+         "answer": "사람"
+        },
+        {
+         "type": "intro",
+         "text": "연필",
+         "speak": "연필",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "✏️"
+        },
+        {
+         "type": "listen_write",
+         "speak": "연필",
+         "answer": "연필"
+        },
+        {
+         "type": "intro",
+         "text": "가방",
+         "speak": "가방",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "👜"
+        },
+        {
+         "type": "listen_write",
+         "speak": "가방",
+         "answer": "가방"
+        },
+        {
+         "type": "intro",
+         "text": "병원",
+         "speak": "병원",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🏥"
+        },
+        {
+         "type": "listen_write",
+         "speak": "병원",
+         "answer": "병원"
+        },
+        {
+         "type": "intro",
+         "text": "선생님",
+         "speak": "선생님",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🧑‍🏫"
+        },
+        {
+         "type": "listen_write",
+         "speak": "선생님",
+         "answer": "선생님"
+        },
+        {
+         "type": "text_picture",
+         "text": "병원",
+         "speak": "병원",
+         "answer": "🏥",
+         "options": [
+          "🐻",
+          "👜",
+          "⚽"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "사람",
+         "speak": "사람",
+         "answer": "🧍",
+         "options": [
+          "📖",
+          "⚽",
+          "🐻"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "가방",
+         "speak": "가방",
+         "answer": "👜",
+         "options": [
+          "🚪",
+          "💧",
+          "🌙"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "연필",
+         "speak": "연필",
+         "answer": "✏️",
+         "options": [
+          "🌾",
+          "🍉",
+          "⛰️"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "수박",
+         "speak": "수박",
+         "answer": "🍉",
+         "options": [
+          "⚽",
+          "🧑‍🏫",
+          "🏥"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "선생님",
+         "speak": "선생님",
+         "answer": "🧑‍🏫",
+         "options": [
+          "👕",
+          "⛰️",
+          "🌙"
+         ]
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🧑‍🏫",
+         "answer": "선생님"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🏥",
+         "answer": "병원"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "✏️",
+         "answer": "연필"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "👜",
+         "answer": "가방"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🧍",
+         "answer": "사람"
+        },
+        {
+         "type": "picture_write",
+         "emoji": "🍉",
+         "answer": "수박"
+        },
+        {
+         "type": "speak",
+         "text": "수박",
+         "emoji": "🍉"
+        },
+        {
+         "type": "speak",
+         "text": "사람",
+         "emoji": "🧍"
+        },
+        {
+         "type": "speak",
+         "text": "연필",
+         "emoji": "✏️"
+        },
+        {
+         "type": "speak",
+         "text": "가방",
+         "emoji": "👜"
+        },
+        {
+         "type": "speak",
+         "text": "병원",
+         "emoji": "🏥"
+        },
+        {
+         "type": "speak",
+         "text": "선생님",
+         "emoji": "🧑‍🏫"
+        }
+       ]
+      }
+     ],
+     "test": {
+      "id": "h_bat_test",
+      "title": "시험",
+      "items": [
+       {
+        "type": "listen_write",
+        "speak": "책",
+        "answer": "책"
+       },
+       {
+        "type": "listen_write",
+        "speak": "연필",
+        "answer": "연필"
+       },
+       {
+        "type": "listen_write",
+        "speak": "사람",
+        "answer": "사람"
+       },
+       {
+        "type": "listen_write",
+        "speak": "곰",
+        "answer": "곰"
+       },
+       {
+        "type": "listen_write",
+        "speak": "방",
+        "answer": "방"
+       },
+       {
+        "type": "picture_choose",
+        "emoji": "✏️",
+        "answer": "연필",
+        "options": [
+         "밥",
+         "낮",
+         "가방"
+        ]
+       },
+       {
+        "type": "picture_choose",
+        "emoji": "🌸",
+        "answer": "꽃",
+        "options": [
+         "가방",
+         "밭",
+         "방"
+        ]
+       },
+       {
+        "type": "picture_choose",
+        "emoji": "⚽",
+        "answer": "공",
+        "options": [
+         "가방",
+         "연필",
+         "책"
+        ]
+       },
+       {
+        "type": "picture_choose",
+        "emoji": "🧍",
+        "answer": "사람",
+        "options": [
+         "밭",
+         "물",
+         "연필"
+        ]
+       },
+       {
+        "type": "picture_write",
+        "emoji": "🌾",
+        "answer": "밭"
+       },
+       {
+        "type": "picture_write",
+        "emoji": "🌙",
+        "answer": "달"
+       },
+       {
+        "type": "picture_write",
+        "emoji": "📖",
+        "answer": "책"
+       },
+       {
+        "type": "picture_write",
+        "emoji": "👕",
+        "answer": "옷"
+       },
+       {
+        "type": "speak",
+        "text": "낮",
+        "emoji": "☀️"
+       },
+       {
+        "type": "speak",
+        "text": "옷",
+        "emoji": "👕"
+       },
+       {
+        "type": "speak",
+        "text": "밭",
+        "emoji": "🌾"
+       },
+       {
+        "type": "speak",
+        "text": "곰",
+        "emoji": "🐻"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "lv1",
+   "title": "1급",
+   "cefr": "A1",
+   "units": [
+    {
+     "id": "a1_greet",
+     "title": "인사",
+     "emoji": "👋",
+     "lessons": [
+      {
+       "id": "a1_greet_l1",
+       "title": "안녕하세요",
+       "items": [
+        {
+         "type": "story",
+         "lines": [
+          "가: 안녕하세요?",
+          "나: 안녕하세요?"
+         ],
+         "emoji": "🙋‍♀️🙋‍♂️",
+         "text": ""
+        },
+        {
+         "type": "intro",
+         "text": "안녕하세요",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "👋"
+        },
+        {
+         "type": "intro",
+         "text": "감사합니다",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🙏"
+        },
+        {
+         "type": "intro",
+         "text": "죄송합니다",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🙇"
+        },
+        {
+         "type": "picture_choose",
+         "emoji": "👋",
+         "answer": "안녕하세요",
+         "options": [
+          "감사합니다",
+          "죄송합니다"
+         ]
+        },
+        {
+         "type": "picture_choose",
+         "emoji": "🙏",
+         "answer": "감사합니다",
+         "options": [
+          "안녕하세요",
+          "죄송합니다"
+         ]
+        },
+        {
+         "type": "picture_choose",
+         "emoji": "🙇",
+         "answer": "죄송합니다",
+         "options": [
+          "감사합니다",
+          "안녕하세요"
+         ]
+        },
+        {
+         "type": "speak",
+         "text": "안녕하세요",
+         "emoji": "👋"
+        },
+        {
+         "type": "speak",
+         "text": "감사합니다",
+         "emoji": "🙏"
+        },
+        {
+         "type": "listen_type",
+         "speak": "안녕하세요",
+         "answer": "안녕하세요"
+        }
+       ]
+      },
+      {
+       "id": "a1_greet_l2",
+       "title": "안녕히 가세요",
+       "items": [
+        {
+         "type": "story",
+         "lines": [
+          "가: 안녕히 가세요.",
+          "나: 안녕히 계세요."
+         ],
+         "emoji": "🏠🚶",
+         "text": ""
+        },
+        {
+         "type": "intro",
+         "text": "안녕히 가세요",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🚶"
+        },
+        {
+         "type": "intro",
+         "text": "안녕히 계세요",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🏠"
+        },
+        {
+         "type": "intro",
+         "text": "네",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "⭕"
+        },
+        {
+         "type": "intro",
+         "text": "아니요",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "❌"
+        },
+        {
+         "type": "picture_choose",
+         "emoji": "⭕",
+         "answer": "네",
+         "options": [
+          "아니요"
+         ]
+        },
+        {
+         "type": "picture_choose",
+         "emoji": "❌",
+         "answer": "아니요",
+         "options": [
+          "네"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "안녕히 가세요",
+         "answer": "안녕히 가세요",
+         "options": [
+          "안녕히 계세요",
+          "안녕하세요"
+         ]
+        },
+        {
+         "type": "speak",
+         "text": "안녕히 가세요",
+         "emoji": "🚶"
+        },
+        {
+         "type": "speak",
+         "text": "네",
+         "emoji": "⭕"
+        },
+        {
+         "type": "picture_type",
+         "emoji": "⭕",
+         "answer": "네"
+        }
+       ]
+      }
+     ],
+     "test": {
+      "id": "a1_greet_test",
+      "title": "시험",
+      "items": [
+       {
+        "type": "listen_choose",
+        "speak": "감사합니다",
+        "answer": "감사합니다",
+        "options": [
+         "죄송합니다",
+         "안녕하세요"
+        ]
+       },
+       {
+        "type": "listen_choose",
+        "speak": "안녕히 계세요",
+        "answer": "안녕히 계세요",
+        "options": [
+         "안녕히 가세요",
+         "안녕하세요"
+        ]
+       },
+       {
+        "type": "picture_choose",
+        "emoji": "🙇",
+        "answer": "죄송합니다",
+        "options": [
+         "감사합니다",
+         "안녕하세요",
+         "네"
+        ]
+       },
+       {
+        "type": "listen_type",
+        "speak": "감사합니다",
+        "answer": "감사합니다"
+       },
+       {
+        "type": "picture_type",
+        "emoji": "👋",
+        "answer": "안녕하세요"
+       },
+       {
+        "type": "picture_type",
+        "emoji": "❌",
+        "answer": "아니요"
+       },
+       {
+        "type": "speak",
+        "text": "안녕하세요",
+        "emoji": "👋"
+       },
+       {
+        "type": "speak",
+        "text": "죄송합니다",
+        "emoji": "🙇"
+       }
+      ]
+     }
+    },
+    {
+     "id": "a1_what",
+     "title": "이게 뭐예요?",
+     "emoji": "📦",
+     "lessons": [
+      {
+       "id": "a1_what_l1",
+       "title": "책이에요",
+       "items": [
+        {
+         "type": "story",
+         "lines": [
+          "가: 이게 뭐예요?",
+          "나: 책이에요."
+         ],
+         "emoji": "📖",
+         "text": ""
+        },
+        {
+         "type": "intro",
+         "text": "책이에요",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "📖"
+        },
+        {
+         "type": "intro",
+         "text": "가방이에요",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "👜"
+        },
+        {
+         "type": "intro",
+         "text": "빵이에요",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🍞"
+        },
+        {
+         "type": "sentence_choose",
+         "prompt": "책___.",
+         "answer": "이에요",
+         "options": [
+          "예요"
+         ],
+         "emoji": "📖"
+        },
+        {
+         "type": "sentence_choose",
+         "prompt": "빵___.",
+         "answer": "이에요",
+         "options": [
+          "예요"
+         ],
+         "emoji": "🍞"
+        },
+        {
+         "type": "picture_choose",
+         "emoji": "👜",
+         "answer": "가방이에요",
+         "options": [
+          "책이에요",
+          "빵이에요"
+         ]
+        },
+        {
+         "type": "speak",
+         "text": "가방이에요",
+         "emoji": "👜"
+        },
+        {
+         "type": "sentence_type",
+         "prompt": "가방___.",
+         "answer": "이에요",
+         "emoji": "👜"
+        }
+       ]
+      },
+      {
+       "id": "a1_what_l2",
+       "title": "사과예요",
+       "items": [
+        {
+         "type": "story",
+         "lines": [
+          "가: 이게 뭐예요?",
+          "나: 사과예요."
+         ],
+         "emoji": "🍎",
+         "text": ""
+        },
+        {
+         "type": "intro",
+         "text": "의자예요",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🪑"
+        },
+        {
+         "type": "intro",
+         "text": "사과예요",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🍎"
+        },
+        {
+         "type": "intro",
+         "text": "우유예요",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🥛"
+        },
+        {
+         "type": "sentence_choose",
+         "prompt": "의자___.",
+         "answer": "예요",
+         "options": [
+          "이에요"
+         ],
+         "emoji": "🪑"
+        },
+        {
+         "type": "sentence_choose",
+         "prompt": "우유___.",
+         "answer": "예요",
+         "options": [
+          "이에요"
+         ],
+         "emoji": "🥛"
+        },
+        {
+         "type": "sentence_choose",
+         "prompt": "책___.",
+         "answer": "이에요",
+         "options": [
+          "예요"
+         ],
+         "emoji": "📖"
+        },
+        {
+         "type": "picture_type",
+         "emoji": "🍎",
+         "answer": "사과"
+        },
+        {
+         "type": "speak",
+         "text": "사과예요",
+         "emoji": "🍎"
+        },
+        {
+         "type": "sentence_type",
+         "prompt": "시계___.",
+         "answer": "예요",
+         "emoji": "⏰"
+        },
+        {
+         "type": "sentence_type",
+         "prompt": "연필___.",
+         "answer": "이에요",
+         "emoji": "✏️"
+        }
+       ]
+      }
+     ],
+     "test": {
+      "id": "a1_what_test",
+      "title": "시험",
+      "items": [
+       {
+        "type": "sentence_choose",
+        "prompt": "사과___.",
+        "answer": "예요",
+        "options": [
+         "이에요"
+        ],
+        "emoji": "🍎"
+       },
+       {
+        "type": "sentence_choose",
+        "prompt": "연필___.",
+        "answer": "이에요",
+        "options": [
+         "예요"
+        ],
+        "emoji": "✏️"
+       },
+       {
+        "type": "sentence_choose",
+        "prompt": "빵___.",
+        "answer": "이에요",
+        "options": [
+         "예요"
+        ],
+        "emoji": "🍞"
+       },
+       {
+        "type": "sentence_choose",
+        "prompt": "책___.",
+        "answer": "이에요",
+        "options": [
+         "예요"
+        ],
+        "emoji": "📖"
+       },
+       {
+        "type": "sentence_type",
+        "prompt": "사과___.",
+        "answer": "예요",
+        "emoji": "🍎"
+       },
+       {
+        "type": "sentence_type",
+        "prompt": "의자___.",
+        "answer": "예요",
+        "emoji": "🪑"
+       },
+       {
+        "type": "sentence_type",
+        "prompt": "시계___.",
+        "answer": "예요",
+        "emoji": "⏰"
+       },
+       {
+        "type": "listen_type",
+        "speak": "우유예요",
+        "answer": "우유예요"
+       },
+       {
+        "type": "picture_type",
+        "emoji": "📖",
+        "answer": "책"
+       },
+       {
+        "type": "speak",
+        "text": "이게 뭐예요?",
+        "emoji": "❓"
+       },
+       {
+        "type": "speak",
+        "text": "의자예요",
+        "emoji": "🪑"
+       }
+      ]
+     }
+    },
+    {
+     "id": "a1_num",
+     "title": "숫자",
+     "emoji": "🔢",
+     "lessons": [
+      {
+       "id": "a1_num_l1",
+       "title": "일 이 삼 사 오",
+       "items": [
+        {
+         "type": "intro",
+         "text": "일",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "1"
+        },
+        {
+         "type": "intro",
+         "text": "이",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "2"
+        },
+        {
+         "type": "intro",
+         "text": "삼",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "3"
+        },
+        {
+         "type": "intro",
+         "text": "사",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "4"
+        },
+        {
+         "type": "intro",
+         "text": "오",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "5"
+        },
+        {
+         "type": "text_picture",
+         "text": "삼",
+         "speak": "삼",
+         "answer": "3",
+         "options": [
+          "1",
+          "5",
+          "2"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "일",
+         "speak": "일",
+         "answer": "1",
+         "options": [
+          "5",
+          "4",
+          "2"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "사",
+         "speak": "사",
+         "answer": "4",
+         "options": [
+          "1",
+          "2",
+          "5"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "이",
+         "speak": "이",
+         "answer": "2",
+         "options": [
+          "5",
+          "3",
+          "1"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "오",
+         "speak": "오",
+         "answer": "5",
+         "options": [
+          "3",
+          "2",
+          "1"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "이",
+         "answer": "이",
+         "options": [
+          "삼",
+          "오",
+          "사"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "삼",
+         "answer": "삼",
+         "options": [
+          "사",
+          "일",
+          "이"
+         ]
+        },
+        {
+         "type": "listen_choose",
+         "speak": "일",
+         "answer": "일",
+         "options": [
+          "오",
+          "삼",
+          "이"
+         ]
+        },
+        {
+         "type": "speak",
+         "text": "일",
+         "emoji": "1"
+        },
+        {
+         "type": "speak",
+         "text": "이",
+         "emoji": "2"
+        },
+        {
+         "type": "speak",
+         "text": "삼",
+         "emoji": "3"
+        },
+        {
+         "type": "speak",
+         "text": "사",
+         "emoji": "4"
+        },
+        {
+         "type": "speak",
+         "text": "오",
+         "emoji": "5"
+        }
+       ]
+      },
+      {
+       "id": "a1_num_l2",
+       "title": "육 칠 팔 구 십",
+       "items": [
+        {
+         "type": "intro",
+         "text": "육",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "6"
+        },
+        {
+         "type": "intro",
+         "text": "칠",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "7"
+        },
+        {
+         "type": "intro",
+         "text": "팔",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "8"
+        },
+        {
+         "type": "intro",
+         "text": "구",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "9"
+        },
+        {
+         "type": "intro",
+         "text": "십",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "10"
+        },
+        {
+         "type": "text_picture",
+         "text": "칠",
+         "speak": "칠",
+         "answer": "7",
+         "options": [
+          "6",
+          "5",
+          "9"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "십",
+         "speak": "십",
+         "answer": "10",
+         "options": [
+          "6",
+          "8",
+          "7"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "육",
+         "speak": "육",
+         "answer": "6",
+         "options": [
+          "7",
+          "9",
+          "8"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "팔",
+         "speak": "팔",
+         "answer": "8",
+         "options": [
+          "4",
+          "1",
+          "9"
+         ]
+        },
+        {
+         "type": "text_picture",
+         "text": "구",
+         "speak": "구",
+         "answer": "9",
+         "options": [
+          "3",
+          "6",
+          "8"
+         ]
+        },
+        {
+         "type": "picture_type",
+         "emoji": "6",
+         "answer": "육"
+        },
+        {
+         "type": "picture_type",
+         "emoji": "7",
+         "answer": "칠"
+        },
+        {
+         "type": "picture_type",
+         "emoji": "8",
+         "answer": "팔"
+        },
+        {
+         "type": "picture_type",
+         "emoji": "1",
+         "answer": "일"
+        },
+        {
+         "type": "speak",
+         "text": "육",
+         "emoji": "6"
+        },
+        {
+         "type": "speak",
+         "text": "칠",
+         "emoji": "7"
+        },
+        {
+         "type": "speak",
+         "text": "팔",
+         "emoji": "8"
+        },
+        {
+         "type": "speak",
+         "text": "구",
+         "emoji": "9"
+        },
+        {
+         "type": "speak",
+         "text": "십",
+         "emoji": "10"
+        }
+       ]
+      }
+     ],
+     "test": {
+      "id": "a1_num_test",
+      "title": "시험",
+      "items": [
+       {
+        "type": "text_picture",
+        "text": "팔",
+        "speak": "팔",
+        "answer": "8",
+        "options": [
+         "5",
+         "4",
+         "1"
+        ]
+       },
+       {
+        "type": "text_picture",
+        "text": "이",
+        "speak": "이",
+        "answer": "2",
+        "options": [
+         "5",
+         "8",
+         "3"
+        ]
+       },
+       {
+        "type": "text_picture",
+        "text": "오",
+        "speak": "오",
+        "answer": "5",
+        "options": [
+         "8",
+         "6",
+         "4"
+        ]
+       },
+       {
+        "type": "text_picture",
+        "text": "십",
+        "speak": "십",
+        "answer": "10",
+        "options": [
+         "2",
+         "6",
+         "3"
+        ]
+       },
+       {
+        "type": "listen_type",
+        "speak": "사",
+        "answer": "사"
+       },
+       {
+        "type": "listen_type",
+        "speak": "오",
+        "answer": "오"
+       },
+       {
+        "type": "listen_type",
+        "speak": "팔",
+        "answer": "팔"
+       },
+       {
+        "type": "picture_type",
+        "emoji": "9",
+        "answer": "구"
+       },
+       {
+        "type": "picture_type",
+        "emoji": "7",
+        "answer": "칠"
+       },
+       {
+        "type": "picture_type",
+        "emoji": "4",
+        "answer": "사"
+       },
+       {
+        "type": "speak",
+        "text": "삼",
+        "emoji": "3"
+       },
+       {
+        "type": "speak",
+        "text": "칠",
+        "emoji": "7"
+       },
+       {
+        "type": "speak",
+        "text": "육",
+        "emoji": "6"
+       }
+      ]
+     }
+    },
+    {
+     "id": "a1_family",
+     "title": "가족",
+     "emoji": "👨‍👩‍👧",
+     "lessons": [
+      {
+       "id": "a1_family_l1",
+       "title": "엄마 아빠",
+       "items": [
+        {
+         "type": "story",
+         "lines": [
+          "이 사람은 엄마예요.",
+          "이 사람은 아빠예요.",
+          "이 사람은 아기예요."
+         ],
+         "emoji": "👨‍👩‍👧",
+         "text": ""
+        },
+        {
+         "type": "intro",
+         "text": "엄마",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "👩"
+        },
+        {
+         "type": "intro",
+         "text": "아빠",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "👨"
+        },
+        {
+         "type": "intro",
+         "text": "아기",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "👶"
+        },
+        {
+         "type": "intro",
+         "text": "할머니",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "👵"
+        },
+        {
+         "type": "intro",
+         "text": "할아버지",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "👴"
+        },
+        {
+         "type": "picture_choose",
+         "emoji": "👶",
+         "answer": "아기",
+         "options": [
+          "엄마",
+          "할머니",
+          "아빠"
+         ]
+        },
+        {
+         "type": "picture_choose",
+         "emoji": "👵",
+         "answer": "할머니",
+         "options": [
+          "아빠",
+          "아기",
+          "할아버지"
+         ]
+        },
+        {
+         "type": "picture_choose",
+         "emoji": "👴",
+         "answer": "할아버지",
+         "options": [
+          "아빠",
+          "아기",
+          "엄마"
+         ]
+        },
+        {
+         "type": "picture_choose",
+         "emoji": "👩",
+         "answer": "엄마",
+         "options": [
+          "할머니",
+          "할아버지",
+          "아빠"
+         ]
+        },
+        {
+         "type": "picture_choose",
+         "emoji": "👨",
+         "answer": "아빠",
+         "options": [
+          "아기",
+          "할머니",
+          "엄마"
+         ]
+        },
+        {
+         "type": "sentence_choose",
+         "prompt": "이 사람은 ___예요.",
+         "answer": "할머니",
+         "options": [
+          "할아버지",
+          "아기"
+         ],
+         "emoji": "👵"
+        },
+        {
+         "type": "picture_type",
+         "emoji": "👨",
+         "answer": "아빠"
+        },
+        {
+         "type": "picture_type",
+         "emoji": "👩",
+         "answer": "엄마"
+        },
+        {
+         "type": "picture_type",
+         "emoji": "👶",
+         "answer": "아기"
+        },
+        {
+         "type": "speak",
+         "text": "엄마예요",
+         "emoji": "👩"
+        },
+        {
+         "type": "speak",
+         "text": "아빠예요",
+         "emoji": "👨"
+        },
+        {
+         "type": "speak",
+         "text": "아기예요",
+         "emoji": "👶"
+        }
+       ]
+      }
+     ],
+     "test": {
+      "id": "a1_family_test",
+      "title": "시험",
+      "items": [
+       {
+        "type": "picture_choose",
+        "emoji": "👴",
+        "answer": "할아버지",
+        "options": [
+         "아기",
+         "아빠",
+         "엄마"
+        ]
+       },
+       {
+        "type": "picture_choose",
+        "emoji": "👶",
+        "answer": "아기",
+        "options": [
+         "엄마",
+         "아빠",
+         "할머니"
+        ]
+       },
+       {
+        "type": "picture_choose",
+        "emoji": "👨",
+        "answer": "아빠",
+        "options": [
+         "아기",
+         "엄마",
+         "할머니"
+        ]
+       },
+       {
+        "type": "sentence_type",
+        "prompt": "이 사람은 ___예요.",
+        "answer": "아빠",
+        "emoji": "👨"
+       },
+       {
+        "type": "sentence_type",
+        "prompt": "이 사람은 ___예요.",
+        "answer": "할아버지",
+        "emoji": "👴"
+       },
+       {
+        "type": "listen_type",
+        "speak": "할머니",
+        "answer": "할머니"
+       },
+       {
+        "type": "speak",
+        "text": "엄마예요",
+        "emoji": "👩"
+       },
+       {
+        "type": "speak",
+        "text": "할머니예요",
+        "emoji": "👵"
+       },
+       {
+        "type": "speak",
+        "text": "할아버지예요",
+        "emoji": "👴"
+       }
+      ]
+     }
+    },
+    {
+     "id": "a1_verbs",
+     "title": "뭐 해요?",
+     "emoji": "🏃",
+     "lessons": [
+      {
+       "id": "a1_verbs_l1",
+       "title": "먹어요 마셔요",
+       "items": [
+        {
+         "type": "story",
+         "lines": [
+          "가: 뭐 해요?",
+          "나: 빵을 먹어요."
+         ],
+         "emoji": "🍞",
+         "text": ""
+        },
+        {
+         "type": "intro",
+         "text": "먹어요",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🍽️"
+        },
+        {
+         "type": "intro",
+         "text": "마셔요",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🥤"
+        },
+        {
+         "type": "intro",
+         "text": "자요",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "😴"
+        },
+        {
+         "type": "sentence_choose",
+         "prompt": "빵을 ___.",
+         "answer": "먹어요",
+         "options": [
+          "마셔요",
+          "자요"
+         ],
+         "emoji": "🍞"
+        },
+        {
+         "type": "sentence_choose",
+         "prompt": "우유를 ___.",
+         "answer": "마셔요",
+         "options": [
+          "먹어요",
+          "자요"
+         ],
+         "emoji": "🥛"
+        },
+        {
+         "type": "picture_choose",
+         "emoji": "😴",
+         "answer": "자요",
+         "options": [
+          "먹어요",
+          "마셔요"
+         ]
+        },
+        {
+         "type": "speak",
+         "text": "빵을 먹어요",
+         "emoji": "🍞"
+        },
+        {
+         "type": "sentence_type",
+         "prompt": "물을 ___.",
+         "answer": "마셔요",
+         "emoji": "💧"
+        }
+       ]
+      },
+      {
+       "id": "a1_verbs_l2",
+       "title": "가요 봐요 읽어요",
+       "items": [
+        {
+         "type": "story",
+         "lines": [
+          "가: 어디에 가요?",
+          "나: 학교에 가요."
+         ],
+         "emoji": "🏫",
+         "text": ""
+        },
+        {
+         "type": "intro",
+         "text": "가요",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "🚶"
+        },
+        {
+         "type": "intro",
+         "text": "봐요",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "👀"
+        },
+        {
+         "type": "intro",
+         "text": "읽어요",
+         "speak": "",
+         "example": "",
+         "exampleEmoji": "",
+         "emoji": "📖"
+        },
+        {
+         "type": "sentence_choose",
+         "prompt": "학교에 ___.",
+         "answer": "가요",
+         "options": [
+          "봐요",
+          "읽어요"
+         ],
+         "emoji": "🏫"
+        },
+        {
+         "type": "sentence_choose",
+         "prompt": "책을 ___.",
+         "answer": "읽어요",
+         "options": [
+          "가요",
+          "마셔요"
+         ],
+         "emoji": "📖"
+        },
+        {
+         "type": "sentence_choose",
+         "prompt": "텔레비전을 ___.",
+         "answer": "봐요",
+         "options": [
+          "먹어요",
+          "가요"
+         ],
+         "emoji": "📺"
+        },
+        {
+         "type": "speak",
+         "text": "책을 읽어요",
+         "emoji": "📖"
+        },
+        {
+         "type": "sentence_type",
+         "prompt": "사과를 ___.",
+         "answer": "먹어요",
+         "emoji": "🍎"
+        },
+        {
+         "type": "listen_type",
+         "speak": "학교에 가요",
+         "answer": "학교에 가요"
+        }
+       ]
+      }
+     ],
+     "test": {
+      "id": "a1_verbs_test",
+      "title": "시험",
+      "items": [
+       {
+        "type": "sentence_choose",
+        "prompt": "물을 ___.",
+        "answer": "마셔요",
+        "options": [
+         "먹어요",
+         "읽어요"
+        ],
+        "emoji": "💧"
+       },
+       {
+        "type": "sentence_choose",
+        "prompt": "밤에 ___.",
+        "answer": "자요",
+        "options": [
+         "가요",
+         "봐요"
+        ],
+        "emoji": "🌙"
+       },
+       {
+        "type": "picture_choose",
+        "emoji": "👀",
+        "answer": "봐요",
+        "options": [
+         "자요",
+         "가요",
+         "먹어요"
+        ]
+       },
+       {
+        "type": "sentence_type",
+        "prompt": "빵을 ___.",
+        "answer": "먹어요",
+        "emoji": "🍞"
+       },
+       {
+        "type": "sentence_type",
+        "prompt": "책을 ___.",
+        "answer": "읽어요",
+        "emoji": "📖"
+       },
+       {
+        "type": "listen_type",
+        "speak": "우유를 마셔요",
+        "answer": "우유를 마셔요"
+       },
+       {
+        "type": "speak",
+        "text": "학교에 가요",
+        "emoji": "🏫"
+       },
+       {
+        "type": "speak",
+        "text": "텔레비전을 봐요",
+        "emoji": "📺"
+       }
+      ]
+     }
+    },
+    {
+     "id": "a1_place",
+     "title": "어디에 있어요?",
+     "emoji": "📍",
+     "lessons": []
+    },
+    {
+     "id": "a1_time",
+     "title": "몇 시예요?",
+     "emoji": "🕒",
+     "lessons": []
+    },
+    {
+     "id": "a1_food",
+     "title": "식당에서",
+     "emoji": "🍜",
+     "lessons": []
+    }
+   ]
+  },
+  {
+   "id": "lv2",
+   "title": "2급",
+   "cefr": "A2",
+   "units": [
+    {
+     "id": "lv2_u1",
+     "title": "과거",
+     "emoji": "⏪",
+     "lessons": []
+    },
+    {
+     "id": "lv2_u2",
+     "title": "날씨",
+     "emoji": "🌦️",
+     "lessons": []
+    },
+    {
+     "id": "lv2_u3",
+     "title": "쇼핑",
+     "emoji": "🛍️",
+     "lessons": []
+    },
+    {
+     "id": "lv2_u4",
+     "title": "교통",
+     "emoji": "🚌",
+     "lessons": []
+    },
+    {
+     "id": "lv2_u5",
+     "title": "취미",
+     "emoji": "🎨",
+     "lessons": []
+    },
+    {
+     "id": "lv2_u6",
+     "title": "계획",
+     "emoji": "🗓️",
+     "lessons": []
+    }
+   ]
+  },
+  {
+   "id": "lv3",
+   "title": "3급",
+   "cefr": "B1",
+   "units": [
+    {
+     "id": "lv3_u1",
+     "title": "높임말",
+     "emoji": "🙇",
+     "lessons": []
+    },
+    {
+     "id": "lv3_u2",
+     "title": "이유와 결과",
+     "emoji": "🔗",
+     "lessons": []
+    },
+    {
+     "id": "lv3_u3",
+     "title": "경험",
+     "emoji": "🧳",
+     "lessons": []
+    },
+    {
+     "id": "lv3_u4",
+     "title": "부탁하기",
+     "emoji": "🤝",
+     "lessons": []
+    },
+    {
+     "id": "lv3_u5",
+     "title": "명절",
+     "emoji": "🏮",
+     "lessons": []
+    },
+    {
+     "id": "lv3_u6",
+     "title": "건강",
+     "emoji": "🩺",
+     "lessons": []
+    }
+   ]
+  },
+  {
+   "id": "lv4",
+   "title": "4급",
+   "cefr": "B2",
+   "units": [
+    {
+     "id": "lv4_u1",
+     "title": "전하는 말",
+     "emoji": "🗣️",
+     "lessons": []
+    },
+    {
+     "id": "lv4_u2",
+     "title": "피동과 사동",
+     "emoji": "🔄",
+     "lessons": []
+    },
+    {
+     "id": "lv4_u3",
+     "title": "뉴스",
+     "emoji": "📰",
+     "lessons": []
+    },
+    {
+     "id": "lv4_u4",
+     "title": "직장 생활",
+     "emoji": "💼",
+     "lessons": []
+    },
+    {
+     "id": "lv4_u5",
+     "title": "환경",
+     "emoji": "🌏",
+     "lessons": []
+    },
+    {
+     "id": "lv4_u6",
+     "title": "토론",
+     "emoji": "⚖️",
+     "lessons": []
+    }
+   ]
+  },
+  {
+   "id": "lv5",
+   "title": "5급",
+   "cefr": "C1",
+   "units": [
+    {
+     "id": "lv5_u1",
+     "title": "사설 읽기",
+     "emoji": "🗞️",
+     "lessons": []
+    },
+    {
+     "id": "lv5_u2",
+     "title": "속담과 관용어",
+     "emoji": "📜",
+     "lessons": []
+    },
+    {
+     "id": "lv5_u3",
+     "title": "논리적인 글쓰기",
+     "emoji": "✍️",
+     "lessons": []
+    },
+    {
+     "id": "lv5_u4",
+     "title": "발표",
+     "emoji": "🎤",
+     "lessons": []
+    },
+    {
+     "id": "lv5_u5",
+     "title": "한국 문학",
+     "emoji": "📚",
+     "lessons": []
+    },
+    {
+     "id": "lv5_u6",
+     "title": "사회 문제",
+     "emoji": "🏛️",
+     "lessons": []
+    }
+   ]
+  }
+ ]
+}

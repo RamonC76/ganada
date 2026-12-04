@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "357861689058",
+    "project_id": "ganada-cormen",
+    "storage_bucket": "ganada-cormen.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:357861689058:android:a419ac66d27f5e9b4180bb",
+        "android_client_info": {
+          "package_name": "com.ganada.hangeul"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "357861689058-8ltsdlib7obogs58e6a026938slusvs8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ganada.hangeul",
+            "certificate_hash": "5b6f9c52580ab7a922506c997abd81e69a005c3c"
+          }
+        },
+        {
+          "client_id": "357861689058-evj436jrjt0qka9187u0mhlm2jrh1bns.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8PuhOzQNfAaPDDQga5J9iweqpCFly-iM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "357861689058-evj436jrjt0qka9187u0mhlm2jrh1bns.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

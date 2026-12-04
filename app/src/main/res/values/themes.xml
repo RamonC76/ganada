@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Ganada" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FFFDF8F2</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
