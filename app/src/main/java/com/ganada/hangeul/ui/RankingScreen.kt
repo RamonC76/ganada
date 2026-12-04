@@ -63,7 +63,7 @@ fun RankingScreen(onEditNickname: () -> Unit) {
     var mine by remember { mutableStateOf<Pair<Long, Long>?>(null) }
     var myUid by remember { mutableStateOf<String?>(null) }
 
-    LaunchedEffect(period, reload, s.points.version, s.settings.nickname, s.leaderboard.account) {
+    LaunchedEffect(period, reload, s.points.version, s.settings.nickname, s.leaderboard.account, s.leaderboard.revision) {
         if (!s.leaderboard.available) { loading = false; return@LaunchedEffect }
         loading = true; failed = false
         try {

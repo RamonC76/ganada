@@ -1,5 +1,6 @@
 package com.ganada.hangeul.data
 
+import com.ganada.hangeul.hangul.Hangul
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -19,8 +20,11 @@ class CurriculumTest {
         for (l in allLessons) for (item in l.items) {
             when (item.type) {
                 ItemType.SPEAK -> assertTrue("${l.id}: speak sin texto", item.text.isNotBlank())
-                ItemType.INTRO, ItemType.STORY -> {}
-                else -> assertTrue("${l.id}: ${item.type} sin respuesta", item.answer.isNotBlank())
+                ItemType.BUILD -> assertEquals(
+                    "${l.id}: las piezas no forman ${item.text}",
+                    item.text, Hangul.compose(item.parts.joinToString("").toList()),
+                )
+                else -> if (item.type.isGraded) assertTrue("${l.id}: ${item.type} sin respuesta", item.answer.isNotBlank())
             }
             if (item.type == ItemType.SENTENCE_CHOOSE || item.type == ItemType.SENTENCE_TYPE) {
                 assertTrue("${l.id}: frase sin hueco", "___" in item.prompt)
