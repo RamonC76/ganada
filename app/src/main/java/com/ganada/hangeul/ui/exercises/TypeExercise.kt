@@ -31,7 +31,7 @@ import com.ganada.hangeul.ui.LocalServices
 import com.ganada.hangeul.ui.Picture
 import com.ganada.hangeul.ui.SpeakerButtons
 import com.ganada.hangeul.ui.rememberKoreanInput
-import com.ganada.hangeul.ui.theme.Blue
+import com.ganada.hangeul.ui.theme.Primary
 import kotlinx.coroutines.delay
 
 /** Respuestas tecleadas, siempre con el teclado coreano de la app. */
@@ -62,7 +62,7 @@ fun TypeExercise(item: Item, isTest: Boolean, answered: Boolean, onSubmit: (Bool
                     Text(
                         buildAnnotatedString {
                             append(parts[0])
-                            withStyle(SpanStyle(color = Blue, textDecoration = TextDecoration.Underline, fontWeight = FontWeight.Bold)) {
+                            withStyle(SpanStyle(color = Primary, textDecoration = TextDecoration.Underline, fontWeight = FontWeight.Bold)) {
                                 append(input.text.ifEmpty { "　　" })
                             }
                             if (parts.size > 1) append(parts[1])

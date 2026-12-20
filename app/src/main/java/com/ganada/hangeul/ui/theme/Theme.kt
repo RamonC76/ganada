@@ -1,35 +1,52 @@
 package com.ganada.hangeul.ui.theme
 
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Shapes
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.dp
 
-val Paper = Color(0xFFFDF8F2)
-val Ink = Color(0xFF1F1B16)
-val Red = Color(0xFFC8102E)
-val Blue = Color(0xFF0047A0)
-val Good = Color(0xFF2E7D32)
-val GoodSoft = Color(0xFFE3F1E4)
-val Bad = Color(0xFFC62828)
-val BadSoft = Color(0xFFFBE4E4)
-val Muted = Color(0xFF8A8178)
-val Line = Color(0xFFE6DDD2)
-
+// Paleta clara de CorMen Data (BRAND.md): contenido claro, acción primaria teal, atención coral.
 private val scheme = lightColorScheme(
-    primary = Red,
+    primary = CormenTealOnLight,
     onPrimary = Color.White,
-    secondary = Blue,
+    primaryContainer = CormenTealSoft,
+    onPrimaryContainer = CormenNavyDeep,
+    secondary = CormenNavy,
     onSecondary = Color.White,
-    background = Paper,
-    onBackground = Ink,
+    tertiary = CormenCoralOnLight,
+    onTertiary = Color.White,
+    error = CormenCoralOnLight,
+    onError = Color.White,
+    errorContainer = CormenCoralSoft,
+    onErrorContainer = CormenNavyDeep,
+    background = CormenSurface,
+    onBackground = CormenNavyDeep,
     surface = Color.White,
-    onSurface = Ink,
-    surfaceVariant = Color(0xFFF3ECE3),
-    outline = Line,
+    onSurface = CormenNavyDeep,
+    surfaceContainer = CormenSurface,
+    surfaceContainerHighest = Color.White,
+    surfaceContainerHigh = Color.White,
+    surfaceContainerLow = Color.White,
+    surfaceVariant = CormenBorder,
+    onSurfaceVariant = CormenTextSecondary,
+    outline = CormenBorderStrong,
+    outlineVariant = CormenBorder,
 )
+
+/** Tarjetas con radio de ~18 dp, como indica la guía de marca. */
+private val shapes = Shapes(
+    medium = RoundedCornerShape(18.dp),
+    large = RoundedCornerShape(24.dp),
+)
+
+/** Fondo oscuro estándar de la marca (135°, navy → navy profundo). */
+val BrandGradient = Brush.linearGradient(listOf(CormenNavy, CormenNavyDeep))
 
 @Composable
 fun GanadaTheme(content: @Composable () -> Unit) {
-    MaterialTheme(colorScheme = scheme, content = content)
+    MaterialTheme(colorScheme = scheme, typography = AppTypography, shapes = shapes, content = content)
 }

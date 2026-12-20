@@ -57,8 +57,8 @@ import com.ganada.hangeul.ui.SessionScreen
 import com.ganada.hangeul.ui.SettingsScreen
 import com.ganada.hangeul.ui.UnitScreen
 import com.ganada.hangeul.ui.theme.GanadaTheme
-import com.ganada.hangeul.ui.theme.Red
 import kotlinx.coroutines.launch
+import com.ganada.hangeul.ui.theme.Primary
 
 class MainActivity : ComponentActivity() {
     private lateinit var services: AppServices
@@ -188,7 +188,7 @@ private fun App() {
                             onClick = { tab = t; unitId = null },
                             icon = { Icon(t.icon, null) },
                             label = { Text(t.label) },
-                            colors = androidx.compose.material3.NavigationBarItemDefaults.colors(selectedIconColor = Red, selectedTextColor = Red),
+                            colors = androidx.compose.material3.NavigationBarItemDefaults.colors(selectedIconColor = Primary, selectedTextColor = Primary),
                         )
                     }
                 }

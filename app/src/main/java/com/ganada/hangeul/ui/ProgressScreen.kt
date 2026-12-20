@@ -41,11 +41,15 @@ import androidx.compose.ui.unit.sp
 import com.ganada.hangeul.data.PASS_SCORE
 import com.ganada.hangeul.data.PointRules
 import com.ganada.hangeul.ui.theme.Bad
-import com.ganada.hangeul.ui.theme.Blue
+import com.ganada.hangeul.ui.theme.Primary
 import com.ganada.hangeul.ui.theme.Good
 import com.ganada.hangeul.ui.theme.Line
 import com.ganada.hangeul.ui.theme.Muted
-import com.ganada.hangeul.ui.theme.Red
+import com.ganada.hangeul.ui.theme.Accent
+import com.ganada.hangeul.ui.theme.CormenCoral
+import com.ganada.hangeul.ui.theme.CormenCoralOnLight
+import com.ganada.hangeul.ui.theme.CormenTealOnLight
+import com.ganada.hangeul.ui.theme.Sora
 
 private val DAY_NAMES = listOf("월", "화", "수", "목", "금", "토", "일")
 
@@ -64,22 +68,22 @@ fun ProgressScreen() {
         Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
-        Text("내 기록", fontSize = 32.sp, fontWeight = FontWeight.Black, modifier = Modifier.padding(vertical = 8.dp))
+        Text("내 기록", fontSize = 32.sp, fontFamily = Sora, fontWeight = FontWeight.ExtraBold, modifier = Modifier.padding(vertical = 8.dp))
 
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            StatCard(Icons.Filled.Bolt, Color(0xFFF5A300), "${points.total}", Modifier.weight(1f))
-            StatCard(Icons.Filled.LocalFireDepartment, Color(0xFFE8501E), "${points.streak}", Modifier.weight(1f))
+            StatCard(Icons.Filled.Bolt, CormenTealOnLight, "${points.total}", Modifier.weight(1f))
+            StatCard(Icons.Filled.LocalFireDepartment, CormenCoralOnLight, "${points.streak}", Modifier.weight(1f))
         }
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            StatCard(Icons.Filled.Spellcheck, Blue, "${progress.itemsLearned()}", Modifier.weight(1f))
+            StatCard(Icons.Filled.Spellcheck, Primary, "${progress.itemsLearned()}", Modifier.weight(1f))
             StatCard(Icons.AutoMirrored.Filled.MenuBook, Good, "$lessonsDone", Modifier.weight(1f))
-            StatCard(Icons.Filled.EmojiEvents, Red, "$unitsPassed", Modifier.weight(1f))
+            StatCard(Icons.Filled.EmojiEvents, Accent, "$unitsPassed", Modifier.weight(1f))
         }
 
         // Meta diaria.
         Card {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Icon(Icons.Filled.Flag, null, tint = Red)
+                Icon(Icons.Filled.Flag, null, tint = Accent)
                 Spacer(Modifier.width(8.dp))
                 Text("오늘", fontSize = 20.sp, fontWeight = FontWeight.Bold)
                 Spacer(Modifier.weight(1f))
@@ -89,7 +93,7 @@ fun ProgressScreen() {
             LinearProgressIndicator(
                 progress = { (points.today.toFloat() / PointRules.DAILY_GOAL).coerceAtMost(1f) },
                 modifier = Modifier.fillMaxWidth().height(14.dp).clip(RoundedCornerShape(7.dp)),
-                color = if (points.today >= PointRules.DAILY_GOAL) Good else Red,
+                color = if (points.today >= PointRules.DAILY_GOAL) Good else Accent,
                 trackColor = Line,
             )
         }
@@ -106,7 +110,7 @@ fun ProgressScreen() {
                             Modifier.width(26.dp)
                                 .height((100 * pts / max).coerceAtLeast(3).dp)
                                 .clip(RoundedCornerShape(6.dp))
-                                .background(if (pts >= PointRules.DAILY_GOAL) Good else if (pts > 0) Blue else Line)
+                                .background(if (pts >= PointRules.DAILY_GOAL) Good else if (pts > 0) Primary else Line)
                         )
                         Spacer(Modifier.height(4.dp))
                         Text(DAY_NAMES[date.dayOfWeek.value - 1], fontSize = 14.sp)
@@ -136,7 +140,7 @@ fun ProgressScreen() {
                             Spacer(Modifier.width(8.dp))
                             Text(unit.title, fontSize = 17.sp, modifier = Modifier.weight(1f))
                             val stars = progress.unitStars(unit)
-                            repeat(3) { Icon(Icons.Filled.Star, null, Modifier.size(16.dp), tint = if (it < stars) Color(0xFFF5B301) else Line) }
+                            repeat(3) { Icon(Icons.Filled.Star, null, Modifier.size(16.dp), tint = if (it < stars) CormenCoral else Line) }
                             Spacer(Modifier.width(8.dp))
                             Text(
                                 if (score >= 0) "$score" else "–",
@@ -164,7 +168,7 @@ private fun StatCard(icon: ImageVector, tint: Color, value: String, modifier: Mo
     Surface(shape = RoundedCornerShape(20.dp), color = Color.White, shadowElevation = 1.dp, modifier = modifier) {
         Column(Modifier.padding(14.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             Icon(icon, null, tint = tint, modifier = Modifier.size(30.dp))
-            Text(value, fontSize = 26.sp, fontWeight = FontWeight.Black)
+            Text(value, fontSize = 26.sp, fontFamily = Sora, fontWeight = FontWeight.ExtraBold)
         }
     }
 }

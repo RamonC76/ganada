@@ -23,7 +23,7 @@ import androidx.compose.ui.unit.sp
 import com.ganada.hangeul.data.Settings
 import com.ganada.hangeul.hangul.Hangul
 import com.ganada.hangeul.ui.theme.Bad
-import com.ganada.hangeul.ui.theme.Blue
+import com.ganada.hangeul.ui.theme.Primary
 import com.ganada.hangeul.ui.theme.Muted
 
 /** 별명: el apodo del ranking también se escribe con el teclado coreano. */
@@ -44,7 +44,7 @@ fun NicknameScreen(onDone: () -> Unit) {
         Column(Modifier.weight(1f).padding(16.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 IconButton(onClick = onDone) { Icon(Icons.AutoMirrored.Filled.ArrowBack, null) }
-                Icon(Icons.Filled.Person, null, tint = Blue, modifier = Modifier.size(32.dp))
+                Icon(Icons.Filled.Person, null, tint = Primary, modifier = Modifier.size(32.dp))
                 Text(" 별명", fontSize = 28.sp)
             }
             Spacer(Modifier.height(24.dp))

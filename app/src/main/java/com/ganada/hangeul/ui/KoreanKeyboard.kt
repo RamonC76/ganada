@@ -35,10 +35,12 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.ganada.hangeul.hangul.Hangul
-import com.ganada.hangeul.ui.theme.Blue
+import com.ganada.hangeul.ui.theme.Primary
 import com.ganada.hangeul.ui.theme.Line
 import com.ganada.hangeul.ui.theme.Muted
-import com.ganada.hangeul.ui.theme.Red
+import com.ganada.hangeul.ui.theme.CormenBorder
+import com.ganada.hangeul.ui.theme.CormenBorderStrong
+import com.ganada.hangeul.ui.theme.Ink
 
 /** Estado del campo de texto: secuencia de teclas jamo; el texto se compone a partir de ella. */
 class KoreanInputState {
@@ -81,15 +83,15 @@ fun KoreanKeyboard(
 ) {
     var shift by remember { mutableStateOf(false) }
     Column(
-        modifier.fillMaxWidth().background(Color(0xFFEDE6DC)).padding(4.dp),
+        modifier.fillMaxWidth().background(CormenBorder).padding(4.dp),
         verticalArrangement = Arrangement.spacedBy(6.dp),
     ) {
         ROWS.forEachIndexed { r, row ->
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                 if (r == 1) Box(Modifier.weight(0.5f))
                 if (r == 2) {
-                    KeyButton(Modifier.weight(1.5f), enabled, if (shift) Blue else Color(0xFFD6CCBF), onClick = { shift = !shift }) {
-                        Icon(Icons.Filled.ArrowUpward, null, tint = if (shift) Color.White else Color.Black)
+                    KeyButton(Modifier.weight(1.5f), enabled, if (shift) Primary else CormenBorderStrong, onClick = { shift = !shift }) {
+                        Icon(Icons.Filled.ArrowUpward, null, tint = if (shift) Color.White else Ink)
                     }
                 }
                 row.forEach { base ->
@@ -101,7 +103,7 @@ fun KoreanKeyboard(
                 }
                 if (r == 1) Box(Modifier.weight(0.5f))
                 if (r == 2) {
-                    KeyButton(Modifier.weight(1.5f), enabled, Color(0xFFD6CCBF), onClick = { state.backspace() }) {
+                    KeyButton(Modifier.weight(1.5f), enabled, CormenBorderStrong, onClick = { state.backspace() }) {
                         Icon(Icons.AutoMirrored.Filled.Backspace, null)
                     }
                 }
@@ -111,7 +113,7 @@ fun KoreanKeyboard(
             KeyButton(Modifier.weight(6f), enabled, Color.White, onClick = { state.type(' ') }) {
                 Icon(Icons.Filled.SpaceBar, null, tint = Muted)
             }
-            KeyButton(Modifier.weight(2f), enabled && state.keys.isNotEmpty(), Red, onClick = onDone) {
+            KeyButton(Modifier.weight(2f), enabled && state.keys.isNotEmpty(), Primary, onClick = onDone) {
                 Icon(Icons.Filled.Check, null, tint = Color.White)
             }
         }

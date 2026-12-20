@@ -31,11 +31,11 @@ import com.ganada.hangeul.ui.BigGlyph
 import com.ganada.hangeul.ui.LocalServices
 import com.ganada.hangeul.ui.Picture
 import com.ganada.hangeul.ui.SpeakerButtons
-import com.ganada.hangeul.ui.theme.Blue
+import com.ganada.hangeul.ui.theme.Primary
 import com.ganada.hangeul.ui.theme.Line
 import com.ganada.hangeul.ui.theme.Muted
-import com.ganada.hangeul.ui.theme.Red
 import kotlinx.coroutines.delay
+import com.ganada.hangeul.ui.theme.CormenNavy
 
 /** Presentación de una letra o palabra nueva: forma, sonido y una imagen de ejemplo. */
 @Composable
@@ -51,7 +51,7 @@ fun IntroCard(item: Item) {
         verticalArrangement = Arrangement.Center,
     ) {
         Picture(item.emoji, size = 72)
-        BigGlyph(item.text, color = Red)
+        BigGlyph(item.text, color = CormenNavy)
         Spacer(Modifier.height(8.dp))
         SpeakerButtons(item.spoken)
         if (item.example.isNotEmpty()) {
@@ -96,7 +96,7 @@ fun BuildCard(item: Item) {
                     shadowElevation = if (silent) 0.dp else 2.dp,
                 ) {
                     Column(Modifier.padding(horizontal = 18.dp, vertical = 8.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                        Text(part, fontSize = 72.sp, color = if (silent) Muted else Blue)
+                        Text(part, fontSize = 72.sp, color = if (silent) Muted else Primary)
                         if (silent) Icon(Icons.AutoMirrored.Filled.VolumeOff, null, tint = Muted, modifier = Modifier.size(28.dp))
                         else Spacer(Modifier.height(28.dp))
                     }
@@ -104,7 +104,7 @@ fun BuildCard(item: Item) {
             }
         }
         Icon(Icons.Filled.ArrowDownward, null, tint = Muted, modifier = Modifier.padding(vertical = 12.dp).size(40.dp))
-        BigGlyph(item.text, color = Red)
+        BigGlyph(item.text, color = CormenNavy)
         Spacer(Modifier.height(8.dp))
         SpeakerButtons(item.spoken)
     }
@@ -119,7 +119,7 @@ fun StoryCard(item: Item) {
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
         Picture(item.emoji, size = 80)
-        if (item.text.isNotEmpty()) Text(item.text, fontSize = 26.sp, color = Red)
+        if (item.text.isNotEmpty()) Text(item.text, fontSize = 26.sp, color = CormenNavy)
         item.lines.forEach { line ->
             Surface(shape = RoundedCornerShape(18.dp), color = Color.White, shadowElevation = 1.dp, modifier = Modifier.fillMaxWidth()) {
                 Row(Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {

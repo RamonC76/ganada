@@ -44,11 +44,11 @@ import com.ganada.hangeul.ui.LocalServices
 import com.ganada.hangeul.ui.Picture
 import com.ganada.hangeul.ui.SpeakerButtons
 import com.ganada.hangeul.ui.rememberDrawingState
-import com.ganada.hangeul.ui.theme.Blue
+import com.ganada.hangeul.ui.theme.Primary
 import com.ganada.hangeul.ui.theme.Muted
-import com.ganada.hangeul.ui.theme.Red
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import com.ganada.hangeul.ui.theme.CormenNavy
 
 /**
  * Escritura a mano en un lienzo en blanco (sin guía).
@@ -85,7 +85,7 @@ fun WriteExercise(item: Item, isTest: Boolean, answered: Boolean, onSubmit: (Boo
                     if (!isTest) SpeakerButtons(item.spoken, big = false)
                 }
                 ItemType.LOOK_WRITE ->
-                    if (showModel) BigGlyph(item.answer, color = Red)
+                    if (showModel) BigGlyph(item.answer, color = CormenNavy)
                     else if (!isTest && !answered) {
                         OutlinedIconButton(onClick = {
                             showModel = true
@@ -136,7 +136,7 @@ fun WriteExercise(item: Item, isTest: Boolean, answered: Boolean, onSubmit: (Boo
                 enabled = !answered && !busy && !drawing.isEmpty && ink.modelState == ModelState.READY,
                 modifier = Modifier.size(76.dp),
                 shape = CircleShape,
-                colors = IconButtonDefaults.filledIconButtonColors(containerColor = Blue),
+                colors = IconButtonDefaults.filledIconButtonColors(containerColor = Primary),
             ) {
                 if (busy) CircularProgressIndicator(Modifier.size(28.dp), color = androidx.compose.ui.graphics.Color.White)
                 else Icon(Icons.Filled.Check, null, Modifier.size(38.dp))

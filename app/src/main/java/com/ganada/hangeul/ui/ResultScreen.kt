@@ -32,9 +32,14 @@ import com.ganada.hangeul.data.PASS_SCORE
 import com.ganada.hangeul.data.Reward
 import com.ganada.hangeul.data.starsFor
 import com.ganada.hangeul.ui.theme.Bad
-import com.ganada.hangeul.ui.theme.Blue
+import com.ganada.hangeul.ui.theme.Primary
 import com.ganada.hangeul.ui.theme.Good
 import com.ganada.hangeul.ui.theme.Line
+import com.ganada.hangeul.ui.theme.CormenCoral
+import com.ganada.hangeul.ui.theme.CormenCoralOnLight
+import com.ganada.hangeul.ui.theme.CormenTealOnLight
+import com.ganada.hangeul.ui.theme.Ink
+import com.ganada.hangeul.ui.theme.Sora
 
 @Composable
 fun ResultScreen(isTest: Boolean, score: Int, reward: Reward, onDone: () -> Unit, onRetry: () -> Unit) {
@@ -57,21 +62,21 @@ fun ResultScreen(isTest: Boolean, score: Int, reward: Reward, onDone: () -> Unit
             fontSize = 34.sp, fontWeight = FontWeight.Bold, color = if (passed) Good else Bad,
         )
         Spacer(Modifier.height(12.dp))
-        Text("$score", fontSize = 60.sp, fontWeight = FontWeight.Black)
+        Text("$score", fontSize = 60.sp, fontFamily = Sora, fontWeight = FontWeight.ExtraBold)
         Row {
-            repeat(3) { Icon(Icons.Filled.Star, null, Modifier.size(44.dp), tint = if (it < stars) Color(0xFFF5B301) else Line) }
+            repeat(3) { Icon(Icons.Filled.Star, null, Modifier.size(44.dp), tint = if (it < stars) CormenCoral else Line) }
         }
         Spacer(Modifier.height(24.dp))
 
         // Puntos ganados y bono de racha.
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Icon(Icons.Filled.Bolt, null, tint = Color(0xFFF5A300), modifier = Modifier.size(36.dp))
-            Text("+${reward.earned}", fontSize = 30.sp, fontWeight = FontWeight.Black, color = Color(0xFF8A5A00))
+            Icon(Icons.Filled.Bolt, null, tint = CormenTealOnLight, modifier = Modifier.size(36.dp))
+            Text("+${reward.earned}", fontSize = 30.sp, fontFamily = Sora, fontWeight = FontWeight.ExtraBold, color = Ink)
         }
         if (reward.streakBonus > 0) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Icon(Icons.Filled.LocalFireDepartment, null, tint = Color(0xFFE8501E), modifier = Modifier.size(30.dp))
-                Text("${reward.streak}  +${reward.streakBonus}", fontSize = 24.sp, fontWeight = FontWeight.Bold, color = Color(0xFF8A2E10))
+                Icon(Icons.Filled.LocalFireDepartment, null, tint = CormenCoralOnLight, modifier = Modifier.size(30.dp))
+                Text("${reward.streak}  +${reward.streakBonus}", fontSize = 24.sp, fontWeight = FontWeight.Bold, color = Ink)
             }
         }
 
@@ -83,7 +88,7 @@ fun ResultScreen(isTest: Boolean, score: Int, reward: Reward, onDone: () -> Unit
             Spacer(Modifier.width(24.dp))
             FilledIconButton(
                 onClick = onDone, modifier = Modifier.size(72.dp),
-                colors = IconButtonDefaults.filledIconButtonColors(containerColor = Blue),
+                colors = IconButtonDefaults.filledIconButtonColors(containerColor = Primary),
             ) { Icon(Icons.Filled.Home, null, Modifier.size(36.dp)) }
         }
     }

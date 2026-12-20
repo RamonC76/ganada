@@ -82,3 +82,6 @@ app/src/main/java/com/ganada/hangeul/
 - Precisión del reconocedor con **jamos sueltos** (ㄱ, ㅏ): ML Kit está entrenado sobre todo con sílabas. Por eso las vocales se escriben como sílaba (아, 어). Si las consonantes sueltas fallan seguido, conviene cambiarlas a sílaba (가) o aceptar más candidatos.
 - El reconocimiento de voz depende de Google y puede "corregir" hacia palabras comunes; se toma la mejor de 5 alternativas.
 - Imágenes: hoy son emoji. Para niveles B1+ hará falta ilustración propia o más contexto escrito en coreano simple.
+
+## Marca
+La interfaz sigue la guía de CorMen Data en [`BRAND.md`](BRAND.md): tokens de color en `res/values/colors.xml` y `ui/theme/Color.kt`, títulos en Sora y texto en Inter (incluidas en `res/font/`), logos en `brand/logo/`.

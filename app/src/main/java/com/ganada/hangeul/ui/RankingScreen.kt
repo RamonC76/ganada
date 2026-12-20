@@ -44,10 +44,13 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.ganada.hangeul.online.Leaderboard
 import com.ganada.hangeul.online.Leaderboard.Period
-import com.ganada.hangeul.ui.theme.Blue
+import com.ganada.hangeul.ui.theme.Primary
 import com.ganada.hangeul.ui.theme.Line
 import com.ganada.hangeul.ui.theme.Muted
-import com.ganada.hangeul.ui.theme.Red
+import com.ganada.hangeul.ui.theme.CormenNavy
+import com.ganada.hangeul.ui.theme.CormenTealOnLight
+import com.ganada.hangeul.ui.theme.CormenTealSoft
+import com.ganada.hangeul.ui.theme.Sora
 
 /** 순위: top 10 de hoy, la semana, el mes y el año. */
 @Composable
@@ -78,11 +81,11 @@ fun RankingScreen(onEditNickname: () -> Unit) {
 
     Column(Modifier.fillMaxSize().padding(16.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(vertical = 8.dp)) {
-            Text("순위", fontSize = 32.sp, fontWeight = FontWeight.Black)
+            Text("순위", fontSize = 32.sp, fontFamily = Sora, fontWeight = FontWeight.ExtraBold)
             Spacer(Modifier.weight(1f))
             Surface(onClick = onEditNickname, shape = RoundedCornerShape(50), color = Color.White, border = BorderStroke(1.dp, Line)) {
                 Row(Modifier.padding(horizontal = 12.dp, vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-                    Icon(Icons.Filled.Person, null, tint = Blue, modifier = Modifier.size(20.dp))
+                    Icon(Icons.Filled.Person, null, tint = Primary, modifier = Modifier.size(20.dp))
                     Spacer(Modifier.width(6.dp))
                     Text(s.settings.nickname.ifEmpty { "?" }, fontSize = 16.sp)
                     Spacer(Modifier.width(6.dp))
@@ -126,8 +129,8 @@ fun RankingScreen(onEditNickname: () -> Unit) {
 private fun RankRow(rank: Long, nickname: String, points: Long, isMe: Boolean) {
     Surface(
         shape = RoundedCornerShape(16.dp),
-        color = if (isMe) Color(0xFFE6EEFA) else Color.White,
-        border = BorderStroke(if (isMe) 2.dp else 1.dp, if (isMe) Blue else Line),
+        color = if (isMe) CormenTealSoft else Color.White,
+        border = BorderStroke(if (isMe) 2.dp else 1.dp, if (isMe) Primary else Line),
         modifier = Modifier.fillMaxWidth(),
     ) {
         Row(Modifier.padding(horizontal = 16.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -135,8 +138,8 @@ private fun RankRow(rank: Long, nickname: String, points: Long, isMe: Boolean) {
             if (medal != null) Text(medal, fontSize = 28.sp, modifier = Modifier.width(44.dp))
             else Text("$rank", fontSize = 20.sp, fontWeight = FontWeight.Bold, color = Muted, modifier = Modifier.width(44.dp))
             Text(nickname, fontSize = 20.sp, fontWeight = if (isMe) FontWeight.Bold else FontWeight.Normal, modifier = Modifier.weight(1f))
-            Icon(Icons.Filled.Bolt, null, tint = Color(0xFFF5A300), modifier = Modifier.size(20.dp))
-            Text("$points", fontSize = 20.sp, fontWeight = FontWeight.Bold, color = if (rank <= 3) Red else Color.Unspecified)
+            Icon(Icons.Filled.Bolt, null, tint = CormenTealOnLight, modifier = Modifier.size(20.dp))
+            Text("$points", fontSize = 20.sp, fontWeight = FontWeight.Bold, color = if (rank <= 3) CormenNavy else Color.Unspecified)
         }
     }
 }

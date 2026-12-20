@@ -53,10 +53,15 @@ import androidx.compose.ui.unit.sp
 import com.ganada.hangeul.AboutInfo
 import com.ganada.hangeul.BuildConfig
 import com.ganada.hangeul.R
-import com.ganada.hangeul.ui.theme.Blue
+import com.ganada.hangeul.ui.theme.Primary
 import com.ganada.hangeul.ui.theme.Muted
-import com.ganada.hangeul.ui.theme.Red
+import com.ganada.hangeul.ui.theme.Accent
 import kotlinx.coroutines.launch
+import com.ganada.hangeul.ui.theme.CormenNavy
+import com.ganada.hangeul.ui.theme.CormenNavyDeep
+import com.ganada.hangeul.ui.theme.CormenTealBright
+import com.ganada.hangeul.ui.theme.Inter
+import com.ganada.hangeul.ui.theme.Sora
 
 /** 설정: práctica oral opcional, apodo y 정보 (acerca de). */
 @Composable
@@ -73,13 +78,13 @@ fun SettingsScreen(onBack: () -> Unit, onEditNickname: () -> Unit) {
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, null) }
-            Text("설정", fontSize = 30.sp, fontWeight = FontWeight.Black)
+            Text("설정", fontSize = 30.sp, fontFamily = Sora, fontWeight = FontWeight.ExtraBold)
         }
 
         Section {
             // Práctica oral opcional: apagada, no aparecen ejercicios de pronunciación.
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Icon(Icons.Filled.Mic, null, tint = Blue, modifier = Modifier.size(28.dp))
+                Icon(Icons.Filled.Mic, null, tint = Primary, modifier = Modifier.size(28.dp))
                 Spacer(Modifier.width(12.dp))
                 Text("말하기 연습", fontSize = 20.sp, modifier = Modifier.weight(1f))
                 Switch(checked = s.settings.oralPractice, onCheckedChange = s.settings::updateOralPractice)
@@ -87,7 +92,7 @@ fun SettingsScreen(onBack: () -> Unit, onEditNickname: () -> Unit) {
         }
         Section(onClick = onEditNickname) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Icon(Icons.Filled.Person, null, tint = Blue, modifier = Modifier.size(28.dp))
+                Icon(Icons.Filled.Person, null, tint = Primary, modifier = Modifier.size(28.dp))
                 Spacer(Modifier.width(12.dp))
                 Text("별명", fontSize = 20.sp)
                 Spacer(Modifier.weight(1f))
@@ -102,11 +107,11 @@ fun SettingsScreen(onBack: () -> Unit, onEditNickname: () -> Unit) {
             if (account == null) GoogleSignInButton()
             else Section {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Icon(Icons.Filled.AccountCircle, null, tint = Blue, modifier = Modifier.size(28.dp))
+                    Icon(Icons.Filled.AccountCircle, null, tint = Primary, modifier = Modifier.size(28.dp))
                     Spacer(Modifier.width(12.dp))
                     Text(account, fontSize = 16.sp, color = Muted, modifier = Modifier.weight(1f))
                     IconButton(onClick = { scope.launch { s.leaderboard.signOut(context) } }) {
-                        Icon(Icons.AutoMirrored.Filled.Logout, "로그아웃", tint = Red)
+                        Icon(Icons.AutoMirrored.Filled.Logout, "로그아웃", tint = Accent)
                     }
                 }
             }
@@ -120,7 +125,7 @@ fun SettingsScreen(onBack: () -> Unit, onEditNickname: () -> Unit) {
         }
         Section {
             Column(Modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-                Text("가나다", fontSize = 34.sp, fontWeight = FontWeight.Black, color = Red)
+                Text("가나다", fontSize = 34.sp, fontFamily = Sora, fontWeight = FontWeight.ExtraBold, color = CormenNavy)
                 Text(
                     "v${BuildConfig.VERSION_NAME}",
                     fontSize = 15.sp, color = Muted,
@@ -128,13 +133,13 @@ fun SettingsScreen(onBack: () -> Unit, onEditNickname: () -> Unit) {
 
                 )
                 Spacer(Modifier.size(16.dp))
-                Surface(shape = RoundedCornerShape(18.dp), color = Color(0xFF10132E)) {
+                Surface(shape = RoundedCornerShape(18.dp), color = CormenNavyDeep) {
                     Row(Modifier.padding(horizontal = 18.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
-                        Image(painterResource(R.drawable.ic_cormen_logo), null, Modifier.size(44.dp))
+                        Image(painterResource(R.drawable.ic_logo_icon), null, Modifier.size(44.dp))
                         Spacer(Modifier.width(10.dp))
                         Column {
-                            Text("CorMen", fontSize = 22.sp, fontWeight = FontWeight.Bold, color = Color.White)
-                            Text("DATA", fontSize = 12.sp, fontWeight = FontWeight.SemiBold, color = Color(0xFF3AEED4), letterSpacing = 3.5.sp)
+                            Text("CorMen", fontSize = 22.sp, fontFamily = Sora, fontWeight = FontWeight.Bold, color = Color.White)
+                            Text("DATA", fontSize = 12.sp, fontFamily = Inter, fontWeight = FontWeight.SemiBold, color = CormenTealBright, letterSpacing = 3.5.sp)
                         }
                     }
                 }
@@ -163,7 +168,7 @@ fun SettingsScreen(onBack: () -> Unit, onEditNickname: () -> Unit) {
             modifier = Modifier.fillMaxWidth(),
         ) {
             Row(horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically) {
-                if (s.settings.devUnlock) Icon(Icons.Filled.LockOpen, null, tint = Red, modifier = Modifier.size(16.dp))
+                if (s.settings.devUnlock) Icon(Icons.Filled.LockOpen, null, tint = Accent, modifier = Modifier.size(16.dp))
                 Text(
                     "© ${java.time.Year.now().value} ${AboutInfo.COMPANY}. Todos los derechos reservados.",
                     fontSize = 12.sp, color = Muted, textAlign = TextAlign.Center,
@@ -192,7 +197,7 @@ private fun Section(onClick: (() -> Unit)? = null, content: @Composable () -> Un
 private fun LinkRow(icon: ImageVector, text: String, onClick: () -> Unit) {
     Section(onClick = onClick) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Icon(icon, null, tint = Blue)
+            Icon(icon, null, tint = Primary)
             Spacer(Modifier.width(12.dp))
             Text(text, fontSize = 17.sp, modifier = Modifier.weight(1f))
             Icon(Icons.AutoMirrored.Filled.OpenInNew, null, tint = Muted, modifier = Modifier.size(18.dp))

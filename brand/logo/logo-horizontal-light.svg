@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" width="420" height="96"><g><rect x="18" y="18" width="60" height="60" rx="14" fill="#10132e" stroke="#00a896" stroke-width="3"/>
+<rect x="36" y="36" width="24" height="24" rx="3" fill="none" stroke="#00a896" stroke-width="2.5"/>
+<rect x="44" y="44" width="8" height="8" rx="1" fill="#ff6b4a"/>
+<rect x="46" y="6" width="4" height="12" rx="1" fill="#10132e"/><rect x="46" y="78" width="4" height="12" rx="1" fill="#10132e"/>
+<rect x="6" y="46" width="12" height="4" rx="1" fill="#10132e"/><rect x="78" y="46" width="12" height="4" rx="1" fill="#10132e"/></g>
+<text x="108" y="58" font-family="Sora, sans-serif" font-size="38" font-weight="700" fill="#10132e">CorMen</text>
+<text x="110" y="82" font-family="Inter, sans-serif" font-size="15" font-weight="600" letter-spacing="3.5" fill="#00a896">DATA</text></svg>

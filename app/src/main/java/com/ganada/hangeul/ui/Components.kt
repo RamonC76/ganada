@@ -31,8 +31,14 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.ganada.hangeul.ui.theme.Blue
+import com.ganada.hangeul.ui.theme.Primary
 import com.ganada.hangeul.ui.theme.Line
+import com.ganada.hangeul.ui.theme.CormenCoralOnLight
+import com.ganada.hangeul.ui.theme.CormenCoralSoft
+import com.ganada.hangeul.ui.theme.CormenTealOnLight
+import com.ganada.hangeul.ui.theme.CormenTealSoft
+import com.ganada.hangeul.ui.theme.CormenTextTertiary
+import com.ganada.hangeul.ui.theme.Ink
 
 /** Botón grande de altavoz + botón de velocidad lenta. */
 @Composable
@@ -44,14 +50,14 @@ fun SpeakerButtons(text: String, modifier: Modifier = Modifier, big: Boolean = t
             onClick = { tts.speak(text) },
             modifier = Modifier.size(size),
             shape = CircleShape,
-            colors = IconButtonDefaults.filledIconButtonColors(containerColor = Blue),
+            colors = IconButtonDefaults.filledIconButtonColors(containerColor = Primary),
         ) { Icon(Icons.AutoMirrored.Filled.VolumeUp, null, Modifier.size(size / 2)) }
         Spacer(Modifier.width(12.dp))
         OutlinedIconButton(
             onClick = { tts.speak(text, slow = true) },
             modifier = Modifier.size(size * 0.7f),
             shape = CircleShape,
-        ) { Icon(Icons.Filled.SlowMotionVideo, null, tint = Blue) }
+        ) { Icon(Icons.Filled.SlowMotionVideo, null, tint = Primary) }
     }
 }
 
@@ -103,10 +109,10 @@ fun OptionCard(
 /** Puntos con ícono de rayo. */
 @Composable
 fun PointsChip(points: Int, modifier: Modifier = Modifier) {
-    Surface(shape = RoundedCornerShape(50), color = Color(0xFFFFF4D6), modifier = modifier) {
+    Surface(shape = RoundedCornerShape(50), color = CormenTealSoft, modifier = modifier) {
         Row(Modifier.padding(horizontal = 10.dp, vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
-            Icon(Icons.Filled.Bolt, null, tint = Color(0xFFF5A300), modifier = Modifier.size(20.dp))
-            Text("$points", fontSize = 16.sp, fontWeight = FontWeight.Bold, color = Color(0xFF8A5A00))
+            Icon(Icons.Filled.Bolt, null, tint = CormenTealOnLight, modifier = Modifier.size(20.dp))
+            Text("$points", fontSize = 16.sp, fontWeight = FontWeight.Bold, color = Ink)
         }
     }
 }
@@ -114,11 +120,11 @@ fun PointsChip(points: Int, modifier: Modifier = Modifier) {
 /** Racha de días seguidos con ícono de fuego. */
 @Composable
 fun StreakChip(days: Int, modifier: Modifier = Modifier) {
-    Surface(shape = RoundedCornerShape(50), color = Color(0xFFFFE6DC), modifier = modifier) {
+    Surface(shape = RoundedCornerShape(50), color = CormenCoralSoft, modifier = modifier) {
         Row(Modifier.padding(horizontal = 10.dp, vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
             Icon(Icons.Filled.LocalFireDepartment, null,
-                tint = if (days > 0) Color(0xFFE8501E) else Color(0xFFBFB3A8), modifier = Modifier.size(20.dp))
-            Text("$days", fontSize = 16.sp, fontWeight = FontWeight.Bold, color = Color(0xFF8A2E10))
+                tint = if (days > 0) CormenCoralOnLight else CormenTextTertiary, modifier = Modifier.size(20.dp))
+            Text("$days", fontSize = 16.sp, fontWeight = FontWeight.Bold, color = Ink)
         }
     }
 }

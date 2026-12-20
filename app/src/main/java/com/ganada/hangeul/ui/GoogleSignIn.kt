@@ -29,8 +29,9 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.ganada.hangeul.ui.theme.Blue
+import com.ganada.hangeul.ui.theme.Primary
 import kotlinx.coroutines.launch
+import com.ganada.hangeul.ui.theme.Sora
 
 /** Botón "Iniciar sesión con Google" para el ranking. */
 @Composable
@@ -56,17 +57,17 @@ fun GoogleSignInButton(modifier: Modifier = Modifier) {
         },
         shape = RoundedCornerShape(50),
         color = Color.White,
-        border = BorderStroke(2.dp, Blue),
+        border = BorderStroke(2.dp, Primary),
         modifier = modifier.fillMaxWidth(),
     ) {
         Row(Modifier.padding(horizontal = 20.dp, vertical = 14.dp), verticalAlignment = Alignment.CenterVertically) {
             Spacer(Modifier.weight(1f))
             if (busy) CircularProgressIndicator(Modifier.size(22.dp), strokeWidth = 2.dp)
-            else Text("G", fontSize = 22.sp, fontWeight = FontWeight.Black, color = Blue)
+            else Text("G", fontSize = 22.sp, fontFamily = Sora, fontWeight = FontWeight.ExtraBold, color = Primary)
             Spacer(Modifier.width(12.dp))
             Text("Google 로그인", fontSize = 18.sp, fontWeight = FontWeight.Bold)
             Spacer(Modifier.width(8.dp))
-            Icon(Icons.AutoMirrored.Filled.Login, null, tint = Blue, modifier = Modifier.size(20.dp))
+            Icon(Icons.AutoMirrored.Filled.Login, null, tint = Primary, modifier = Modifier.size(20.dp))
             Spacer(Modifier.weight(1f))
         }
     }

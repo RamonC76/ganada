@@ -36,11 +36,12 @@ import com.ganada.hangeul.data.Lesson
 import com.ganada.hangeul.data.PASS_SCORE
 import com.ganada.hangeul.data.StudyUnit
 import com.ganada.hangeul.ui.theme.Bad
-import com.ganada.hangeul.ui.theme.Blue
+import com.ganada.hangeul.ui.theme.Primary
 import com.ganada.hangeul.ui.theme.Good
 import com.ganada.hangeul.ui.theme.Line
 import com.ganada.hangeul.ui.theme.Muted
-import com.ganada.hangeul.ui.theme.Red
+import com.ganada.hangeul.ui.theme.Accent
+import com.ganada.hangeul.ui.theme.CormenSurface
 
 @Composable
 fun UnitScreen(unit: StudyUnit, onBack: () -> Unit, onStart: (Lesson, isTest: Boolean) -> Unit) {
@@ -69,7 +70,7 @@ fun UnitScreen(unit: StudyUnit, onBack: () -> Unit, onStart: (Lesson, isTest: Bo
                 trailing = {
                     when {
                         done -> Icon(Icons.Filled.CheckCircle, null, tint = Good, modifier = Modifier.size(32.dp))
-                        unlocked -> Icon(Icons.Filled.PlayCircle, null, tint = Blue, modifier = Modifier.size(32.dp))
+                        unlocked -> Icon(Icons.Filled.PlayCircle, null, tint = Primary, modifier = Modifier.size(32.dp))
                         else -> Icon(Icons.Filled.Lock, null, tint = Muted)
                     }
                 },
@@ -85,7 +86,7 @@ fun UnitScreen(unit: StudyUnit, onBack: () -> Unit, onStart: (Lesson, isTest: Bo
                 number = null,
                 title = test.title,
                 unlocked = unlocked,
-                accent = Red,
+                accent = Accent,
                 trailing = {
                     if (score >= 0) Text("$score", fontSize = 22.sp, fontWeight = FontWeight.Bold,
                         color = if (score >= PASS_SCORE) Good else Bad)
@@ -103,14 +104,14 @@ private fun StepRow(
     title: String,
     unlocked: Boolean,
     onClick: () -> Unit,
-    accent: Color = Blue,
+    accent: Color = Primary,
     trailing: @Composable () -> Unit,
 ) {
     Surface(
         onClick = onClick,
         enabled = unlocked,
         shape = RoundedCornerShape(20.dp),
-        color = if (unlocked) Color.White else Color(0xFFF1EBE3),
+        color = if (unlocked) Color.White else CormenSurface,
         border = BorderStroke(if (number == null) 2.dp else 1.dp, if (number == null && unlocked) accent else Line),
         modifier = Modifier.fillMaxWidth(),
     ) {

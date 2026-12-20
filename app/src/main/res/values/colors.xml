@@ -1,3 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="ic_launcher_background">#FFC8102E</color>
+    <color name="cormen_navy">#1e2a5e</color>
+    <color name="cormen_navy_deep">#10132e</color>
+    <color name="cormen_chip">#161f49</color>
+    <color name="cormen_teal">#00d9c0</color>
+    <color name="cormen_teal_bright">#3aeed4</color>
+    <color name="cormen_teal_on_light">#00a896</color>
+    <color name="cormen_coral">#ff6b4a</color>
+    <color name="cormen_coral_on_light">#e85c3a</color>
+    <color name="cormen_surface">#f4f6fb</color>
+    <color name="cormen_border">#e4e7f1</color>
+    <color name="cormen_border_strong">#d8dcea</color>
+    <color name="cormen_text_secondary">#4a4f66</color>
+    <color name="cormen_text_tertiary">#8a8fa3</color>
+    <color name="ic_launcher_background">#10132e</color>
 </resources>

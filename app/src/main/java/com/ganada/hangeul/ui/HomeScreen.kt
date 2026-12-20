@@ -49,11 +49,18 @@ import com.ganada.hangeul.data.Level
 import com.ganada.hangeul.data.PASS_SCORE
 import com.ganada.hangeul.data.StudyUnit
 import com.ganada.hangeul.ink.HandwritingRecognizer.ModelState
-import com.ganada.hangeul.ui.theme.Blue
+import com.ganada.hangeul.ui.theme.Primary
 import com.ganada.hangeul.ui.theme.Good
 import com.ganada.hangeul.ui.theme.Line
 import com.ganada.hangeul.ui.theme.Muted
-import com.ganada.hangeul.ui.theme.Red
+import com.ganada.hangeul.ui.theme.Accent
+import com.ganada.hangeul.ui.theme.CormenBorder
+import com.ganada.hangeul.ui.theme.CormenCoral
+import com.ganada.hangeul.ui.theme.CormenCoralSoft
+import com.ganada.hangeul.ui.theme.CormenNavy
+import com.ganada.hangeul.ui.theme.CormenSurface
+import com.ganada.hangeul.ui.theme.CormenTealSoft
+import com.ganada.hangeul.ui.theme.Sora
 
 @Composable
 fun HomeScreen(onOpenUnit: (StudyUnit) -> Unit, onOpenSettings: () -> Unit) {
@@ -76,7 +83,7 @@ fun HomeScreen(onOpenUnit: (StudyUnit) -> Unit, onOpenSettings: () -> Unit) {
     ) {
         item {
             Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(vertical = 8.dp)) {
-                Text("가나다", fontSize = 36.sp, fontWeight = FontWeight.Black, color = Red)
+                Text("가나다", fontSize = 36.sp, fontFamily = Sora, fontWeight = FontWeight.ExtraBold, color = CormenNavy)
                 Spacer(Modifier.weight(1f))
                 if (services.ink.modelState == ModelState.DOWNLOADING || services.ink.modelState == ModelState.CHECKING) {
                     Icon(Icons.Filled.CloudDownload, null, tint = Muted)
@@ -95,12 +102,12 @@ fun HomeScreen(onOpenUnit: (StudyUnit) -> Unit, onOpenSettings: () -> Unit) {
                     onClick = {
                         context.startActivity(Intent(TextToSpeech.Engine.ACTION_INSTALL_TTS_DATA).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
                     },
-                    shape = RoundedCornerShape(16.dp), color = Color(0xFFFFF3E0),
+                    shape = RoundedCornerShape(16.dp), color = CormenCoralSoft,
                 ) {
                     Row(Modifier.fillMaxWidth().padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
-                        Icon(Icons.AutoMirrored.Filled.VolumeOff, null, tint = Red, modifier = Modifier.size(32.dp))
+                        Icon(Icons.AutoMirrored.Filled.VolumeOff, null, tint = Accent, modifier = Modifier.size(32.dp))
                         Spacer(Modifier.width(12.dp))
-                        Icon(Icons.Filled.CloudDownload, null, tint = Red)
+                        Icon(Icons.Filled.CloudDownload, null, tint = Accent)
                     }
                 }
             }
@@ -132,9 +139,9 @@ private fun LevelHeader(level: Level, unlocked: Boolean, open: Boolean, onToggle
         enabled = unlocked,
         shape = RoundedCornerShape(20.dp),
         color = when {
-            complete -> Color(0xFFE8F3E9)
-            unlocked -> Color(0xFFF3ECE3)
-            else -> Color(0xFFECE6DF)
+            complete -> CormenTealSoft
+            unlocked -> CormenBorder
+            else -> CormenSurface
         },
         modifier = Modifier.fillMaxWidth().padding(top = 6.dp),
     ) {
@@ -184,7 +191,7 @@ private fun UnitRow(unit: StudyUnit, onOpen: (StudyUnit) -> Unit) {
         onClick = { onOpen(unit) },
         enabled = unlocked,
         shape = RoundedCornerShape(20.dp),
-        color = if (unlocked) Color.White else Color(0xFFF1EBE3),
+        color = if (unlocked) Color.White else CormenSurface,
         border = BorderStroke(if (complete) 2.dp else 1.dp, if (complete) Good else Line),
         modifier = Modifier.fillMaxWidth().padding(start = 12.dp),
     ) {
@@ -199,9 +206,9 @@ private fun UnitRow(unit: StudyUnit, onOpen: (StudyUnit) -> Unit) {
             when {
                 planned -> Icon(Icons.Filled.Construction, null, tint = Muted)
                 !unlocked -> Icon(Icons.Filled.Lock, null, tint = Muted)
-                stars > 0 -> Row { repeat(3) { Icon(Icons.Filled.Star, null, tint = if (it < stars) Color(0xFFF5B301) else Line) } }
+                stars > 0 -> Row { repeat(3) { Icon(Icons.Filled.Star, null, tint = if (it < stars) CormenCoral else Line) } }
                 complete -> Icon(Icons.Filled.CheckCircle, null, tint = Good)
-                else -> Icon(Icons.Filled.Star, null, tint = Blue.copy(alpha = 0.25f))
+                else -> Icon(Icons.Filled.Star, null, tint = Primary.copy(alpha = 0.25f))
             }
         }
     }

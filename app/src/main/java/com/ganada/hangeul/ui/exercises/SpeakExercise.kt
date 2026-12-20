@@ -55,11 +55,12 @@ import com.ganada.hangeul.ui.LocalServices
 import com.ganada.hangeul.ui.Picture
 import com.ganada.hangeul.ui.SpeakerButtons
 import com.ganada.hangeul.ui.theme.Bad
-import com.ganada.hangeul.ui.theme.Blue
+import com.ganada.hangeul.ui.theme.Primary
 import com.ganada.hangeul.ui.theme.Good
 import com.ganada.hangeul.ui.theme.Line
 import com.ganada.hangeul.ui.theme.Muted
-import com.ganada.hangeul.ui.theme.Red
+import com.ganada.hangeul.ui.theme.Accent
+import com.ganada.hangeul.ui.theme.CormenTextTertiary
 
 /** Similitud mínima (a nivel jamo) entre lo que entendió el reconocedor y la frase. */
 private const val SPEAK_PASS = 0.8
@@ -129,7 +130,7 @@ fun SpeakExercise(
             enabled = !answered && !recorder.isRecording,
             modifier = Modifier.size(104.dp).scale(if (listening) 1f + speech.level * 0.25f else 1f),
             shape = CircleShape,
-            colors = IconButtonDefaults.filledIconButtonColors(containerColor = if (listening) Red else Blue),
+            colors = IconButtonDefaults.filledIconButtonColors(containerColor = if (listening) Accent else Primary),
         ) { Icon(Icons.Filled.Mic, null, Modifier.size(52.dp)) }
 
         // Intentos: un punto por intento.
@@ -173,8 +174,8 @@ fun SpeakExercise(
                     enabled = !listening,
                     modifier = Modifier.size(56.dp),
                 ) {
-                    if (recorder.isRecording) Icon(Icons.Filled.Stop, null, tint = Red)
-                    else Icon(Icons.Filled.FiberManualRecord, null, tint = Red)
+                    if (recorder.isRecording) Icon(Icons.Filled.Stop, null, tint = Accent)
+                    else Icon(Icons.Filled.FiberManualRecord, null, tint = Accent)
                 }
                 OutlinedIconButton(
                     onClick = { recorder.play() },
@@ -198,10 +199,10 @@ fun SpeakExercise(
         if (!answered) {
             Spacer(Modifier.height(8.dp))
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Icon(Icons.Filled.MicOff, null, tint = if (unusable) Red else Muted)
+                Icon(Icons.Filled.MicOff, null, tint = if (unusable) Accent else Muted)
                 Spacer(Modifier.width(12.dp))
                 OutlinedIconButton(onClick = { speech.reset(); recorder.release(); onSkip() }, modifier = Modifier.size(56.dp)) {
-                    Icon(Icons.Filled.SkipNext, null, tint = if (unusable) Red else Color.Gray)
+                    Icon(Icons.Filled.SkipNext, null, tint = if (unusable) Accent else CormenTextTertiary)
                 }
             }
         }

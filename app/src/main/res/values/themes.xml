@@ -1,6 +1,7 @@
 <resources>
     <style name="Theme.Ganada" parent="android:Theme.Material.Light.NoActionBar">
-        <item name="android:statusBarColor">#FFFDF8F2</item>
+        <item name="android:windowBackground">@color/cormen_surface</item>
+        <item name="android:statusBarColor">@color/cormen_surface</item>
         <item name="android:windowLightStatusBar">true</item>
     </style>
 </resources>

@@ -52,11 +52,12 @@ import com.ganada.hangeul.ui.exercises.TypeExercise
 import com.ganada.hangeul.ui.exercises.WriteExercise
 import com.ganada.hangeul.ui.theme.Bad
 import com.ganada.hangeul.ui.theme.BadSoft
-import com.ganada.hangeul.ui.theme.Blue
+import com.ganada.hangeul.ui.theme.Primary
 import com.ganada.hangeul.ui.theme.Good
 import com.ganada.hangeul.ui.theme.GoodSoft
 import com.ganada.hangeul.ui.theme.Line
-import com.ganada.hangeul.ui.theme.Red
+import com.ganada.hangeul.ui.theme.Accent
+import com.ganada.hangeul.ui.theme.Sora
 
 @Composable
 fun SessionScreen(lesson: Lesson, isTest: Boolean, onExit: () -> Unit, onFinished: (SessionOutcome) -> Unit) {
@@ -78,11 +79,11 @@ fun SessionScreen(lesson: Lesson, isTest: Boolean, onExit: () -> Unit, onFinishe
         Column(Modifier.fillMaxSize()) {
             Row(Modifier.fillMaxWidth().padding(8.dp), verticalAlignment = Alignment.CenterVertically) {
                 IconButton(onClick = onExit) { Icon(Icons.Filled.Close, null) }
-                if (isTest) Icon(Icons.Filled.Quiz, null, tint = Red, modifier = Modifier.padding(end = 8.dp))
+                if (isTest) Icon(Icons.Filled.Quiz, null, tint = Accent, modifier = Modifier.padding(end = 8.dp))
                 LinearProgressIndicator(
                     progress = { session.progress },
                     modifier = Modifier.weight(1f).height(12.dp).clip(RoundedCornerShape(6.dp)),
-                    color = if (isTest) Red else Good,
+                    color = if (isTest) Accent else Good,
                     trackColor = Line,
                 )
                 Spacer(Modifier.width(12.dp))
@@ -152,7 +153,7 @@ private fun ExerciseBody(
 }
 
 @Composable
-fun ContinueButton(onClick: () -> Unit, modifier: Modifier = Modifier, color: Color = Blue) {
+fun ContinueButton(onClick: () -> Unit, modifier: Modifier = Modifier, color: Color = Primary) {
     Button(
         onClick = onClick,
         modifier = modifier.fillMaxWidth().height(60.dp),
@@ -180,7 +181,7 @@ private fun FeedbackPanel(item: Item, fb: Feedback, onNext: () -> Unit) {
             Spacer(Modifier.width(12.dp))
             Text(if (fb.correct) "맞아요!" else "정답", color = fg, fontSize = 26.sp, fontWeight = FontWeight.Bold)
             Spacer(Modifier.weight(1f))
-            if (fb.points > 0) Text("+${fb.points}", color = fg, fontSize = 24.sp, fontWeight = FontWeight.Black)
+            if (fb.points > 0) Text("+${fb.points}", color = fg, fontSize = 24.sp, fontFamily = Sora, fontWeight = FontWeight.ExtraBold)
         }
         Row(verticalAlignment = Alignment.CenterVertically) {
             Picture(item.emoji, size = 40)
