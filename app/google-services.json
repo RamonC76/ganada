@@ -7,6 +7,43 @@
   "client": [
     {
       "client_info": {
+        "mobilesdk_app_id": "1:357861689058:android:710dc61ac0ed68834180bb",
+        "android_client_info": {
+          "package_name": "com.cormen.ganada"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "357861689058-l6deodd5cmsk0gl2jm56rfrmkmf90se6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.cormen.ganada",
+            "certificate_hash": "51d2da3ec46b8656cada414729eb885d3797f26a"
+          }
+        },
+        {
+          "client_id": "357861689058-evj436jrjt0qka9187u0mhlm2jrh1bns.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8PuhOzQNfAaPDDQga5J9iweqpCFly-iM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "357861689058-evj436jrjt0qka9187u0mhlm2jrh1bns.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
         "mobilesdk_app_id": "1:357861689058:android:a419ac66d27f5e9b4180bb",
         "android_client_info": {
           "package_name": "com.ganada.hangeul"
@@ -19,6 +56,14 @@
           "android_info": {
             "package_name": "com.ganada.hangeul",
             "certificate_hash": "5b6f9c52580ab7a922506c997abd81e69a005c3c"
+          }
+        },
+        {
+          "client_id": "357861689058-vpi1a2u0i3svorp50a7jdcl27pm13s7c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ganada.hangeul",
+            "certificate_hash": "51d2da3ec46b8656cada414729eb885d3797f26a"
           }
         },
         {
