@@ -2,6 +2,8 @@
 
 App Android (Kotlin + Jetpack Compose) para aprender coreano sin traducción. Producto de CorMen Data. Ver [README.md](README.md).
 
+El paquete instalado (`applicationId`) es `com.cormen.ganada`; el `namespace` y las carpetas del código siguen en `com.ganada.hangeul`.
+
 ## Brand (CorMen Data)
 Visual identity lives in `BRAND.md` (logo, colors, typography only). Follow it for every UI.
 - Use the color tokens (`res/values/colors.xml` / `ui/theme/Color.kt`); never hard-code hex values in screens.

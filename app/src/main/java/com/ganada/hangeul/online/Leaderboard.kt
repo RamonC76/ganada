@@ -1,5 +1,6 @@
 package com.ganada.hangeul.online
 
+import com.ganada.hangeul.R
 import android.content.Context
 import android.util.Log
 import androidx.compose.runtime.getValue
@@ -54,7 +55,7 @@ class Leaderboard(context: Context) {
      * Solo existe si el proveedor Google está activado en Firebase y el JSON se descargó después.
      */
     private val webClientId: String? = context.resources
-        .getIdentifier("default_web_client_id", "string", context.packageName)
+        .getIdentifier("default_web_client_id", "string", context.resources.getResourcePackageName(R.string.app_name))
         .takeIf { it != 0 }?.let(context::getString)
 
     /** Correo de la cuenta de Google con sesión iniciada, o null. Es estado de Compose. */

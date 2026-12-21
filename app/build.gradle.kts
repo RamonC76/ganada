@@ -6,9 +6,16 @@ plugins {
     alias(libs.plugins.kotlin.serialization)
 }
 
-// El ranking usa Firebase (acceso con Google). Sin app/google-services.json la app compila igual y el ranking queda sin conexión.
-if (file("google-services.json").exists()) {
+// Paquete instalado. Cambió de com.ganada.hangeul a com.cormen.ganada; el namespace del código sigue igual.
+val appId = "com.cormen.ganada"
+
+// El ranking usa Firebase (acceso con Google). Si app/google-services.json no existe o no trae una app
+// con este paquete, la app compila igual y el ranking queda sin conexión.
+val googleServices = file("google-services.json")
+if (googleServices.exists() && googleServices.readText().contains("\"$appId\"")) {
     apply(plugin = "com.google.gms.google-services")
+} else if (googleServices.exists()) {
+    logger.warn("google-services.json no incluye el paquete $appId: el ranking quedará sin conexión")
 }
 
 android {
@@ -16,7 +23,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.ganada.hangeul"
+        applicationId = appId
         minSdk = 26
         targetSdk = 36
         versionCode = 1

@@ -31,7 +31,7 @@ La interfaz está solo en coreano y usa íconos.
 Meta diaria: 50 puntos. El ranking público (**순위**) muestra el top 10 de hoy, la semana, el mes y el año, con apodo (escrito en hangul con el teclado de la app). Los periodos se cortan con la hora del centro de México (`Leaderboard.ZONE`).
 
 ### Configurar Firebase (necesario para el ranking)
-1. En https://console.firebase.google.com crea un proyecto y agrega una app Android con el paquete `com.ganada.hangeul`.
+1. En https://console.firebase.google.com crea un proyecto y agrega una app Android con el paquete `com.cormen.ganada` (antes era `com.ganada.hangeul`; el código sigue en ese namespace). Si `google-services.json` no trae ese paquete, la app compila con el ranking sin conexión.
 2. Descarga `google-services.json` y ponlo en `app/`. Sin ese archivo la app compila y funciona, pero el ranking muestra una nube tachada.
 3. **Authentication** → Método de inicio de sesión → activa **Google** (elige un correo de asistencia).
    Luego, en **Configuración del proyecto → Tus apps → Ganada**, agrega la huella **SHA-1** de cada llave con la que firmes (debug: `./gradlew signingReport`; la de Play Console si publicas) y **vuelve a descargar `google-services.json`**: hasta entonces no trae el ID de cliente web y el botón de Google falla.
